@@ -1,1 +1,11 @@
+<<<<<<< Updated upstream
 ./venv
+=======
+venv/
+.env
+__pycache__/
+
+# IGNORAR
+maquinavirtual/lib/site-packages/
+maquinavirtual/Scripts/*
+>>>>>>> Stashed changes

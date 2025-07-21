@@ -1,7 +1,7 @@
-tensorflow==2.13.0
-keras==2.13.1
-keras-tuner==1.3.5
-opencv-python==4.9.0.80
-numpy==1.24.3
-pandas==2.0.3
+tensorflow
+keras
+keras-tuner
+opencv-python
+numpy
+pandas
 
