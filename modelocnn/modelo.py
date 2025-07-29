@@ -6,7 +6,7 @@ from tensorflow.keras.preprocessing.image import ImageDataGenerator
 from tensorflow.keras.optmizers import SGD
 from tensorflow.keras.models import Sequential
 
-datasset = ''
+datassetTreino = '/all_mias/separadas/maligno'
 
 labels = []
 
@@ -44,7 +44,7 @@ modelocnn = Sequential([
 
  Dense(1, activation = 'sigmoid')   
 ])
-
+# [0.24]]
 """" Configuração do otimizador """
 sgd = SGD(learning_rate=0.01, momentum=0.9)
 
