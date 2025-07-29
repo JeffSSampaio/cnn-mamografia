@@ -4,4 +4,5 @@ keras-tuner
 opencv-python
 numpy
 pandas
+openpyxl
 
