@@ -1,64 +1,42 @@
 import os
 import shutil
+import pandas as pd
 
-# Caminhos
-info_path = r"Info.txt"
-pasta_origem = r"C:\Users\Cybelle\Downloads\all-mias"
-pasta_destino = r"C:\Users\Cybelle\OneDrive\Área de Trabalho\all-mias\separadas"
+os.makedirs('datassetDMID/teste', exist_ok=True)
+os.makedirs('datassetDMID/treino/benigno', exist_ok=True)
+os.makedirs('datassetDMID/treino/maligno', exist_ok=True)
+arquivo = 'Metadata.xlsx'
 
-# Subpastas para cada classe
-pastas = {
-    "benigno": os.path.join(pasta_destino, "benigno"),
-    "maligno": os.path.join(pasta_destino, "maligno"),
-    "normais": os.path.join(pasta_destino, "normais"),
-}
+df = pd.read_excel(arquivo, sheet_name='Tabela')
 
-# Cria pastas se não existirem
-for pasta in pastas.values():
-    os.makedirs(pasta, exist_ok=True)
+def SepararPastas(caminho_imgs):
+    for i,linha in df.iterrows():
+        nome_arquivo = str(linha['Image']).strip() 
+        nome_arquivo_png = nome_arquivo + '.png'
+        caminho_completo = os.path.join(caminho_imgs, nome_arquivo_png)
 
-# Lê o info.txt
-with open(info_path, "r") as file:
-    linhas = file.readlines()
-
-for linha in linhas:
-    partes = linha.strip().split()
-    if len(partes) < 3:
-        continue
-
-    nome_base = partes[0]
-    classe = partes[2]
-
-    if classe == "NORM":
-        destino = pastas["normais"]
-    else:
-        if len(partes) >= 4:
-            severidade = partes[3]
-            if severidade == "B":
-                destino = pastas["benigno"]
-            elif severidade == "M":
-                destino = pastas["maligno"]
-            else:
-                continue
-        else:
+        if not os.path.exists(caminho_completo):
+            print(f"Arquivo não encontrado: {caminho_completo}")
             continue
 
-    # Verifica se a imagem existe
-    nome_img_pgm = nome_base + ".pgm"
-    nome_img_png = nome_base + ".png"
+        classe = str(linha['Class of abnormality']).strip().upper()
 
-    caminho_img = None
-    if os.path.exists(os.path.join(pasta_origem, nome_img_pgm)):
-        caminho_img = os.path.join(pasta_origem, nome_img_pgm)
-    elif os.path.exists(os.path.join(pasta_origem, nome_img_png)):
-        caminho_img = os.path.join(pasta_origem, nome_img_png)
-    else:
-        print(f"❌ Imagem não encontrada: {nome_base}")
-        continue
+        if classe == 'M':
+            shutil.copy(caminho_completo, 'datassetDMID/treino/maligno')
+            print(f"Arquivo {nome_arquivo_png} copiado para a pasta maligno.")
+        elif classe == 'B':
+            shutil.copy(caminho_completo, 'datassetDMID/treino/benigno')
+            print(f"Arquivo {nome_arquivo_png} copiado para a pasta benigno.")
+        else:
+            print(f"Classe desconhecida: {linha['Class of abnormality']} para o arquivo {nome_arquivo_png}")
 
-    # Copia a imagem para a pasta correspondente
-    try:
-        shutil.copy(caminho_img, destino)
-        print(f"✅ Copiado: {nome_base} → {destino}")
-    except Exception as e:
-        print(f"❌ Erro ao copiar {nome_base}: {e}")
+def deslocarImgs (caminho_imgs, caminho_destino):
+    for arquivo in os.listdir(caminho_imgs):
+        if arquivo.endswith('.png'):
+            caminho_completo = os.path.join(caminho_imgs, arquivo)
+            shutil.move(caminho_completo, caminho_destino)
+            print(f"Arquivo {arquivo} movido para {caminho_destino}")
+
+#SepararPastas(r'C:\Users\jeffe_cjks0ez\Desktop\fapemaProjeto\cnn-mamografia\DMID_PNG\512\PLA_PNG')
+
+deslocarImgs(r'C:\Users\jeffe_cjks0ez\Desktop\fapemaProjeto\cnn-mamografia\DMID_PNG\1024\TIFF', 'datassetDMID/teste')
