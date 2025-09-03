@@ -6,9 +6,32 @@ from tensorflow.keras.preprocessing.image import ImageDataGenerator
 from tensorflow.keras.optmizers import SGD
 from tensorflow.keras.models import Sequential
 
-datassetTreino = '/all_mias/separadas/maligno'
+base_diretorio = os.path.dirname(os.path.abspath(__file__))
+treino_diretorio = os.path.join(base_diretorio, 'datassetDMID', 'treino')
 
-labels = []
+
+datagen = ImageDataGenerator(
+    rescale=1./255,
+    validation_split=0.2,
+)
+
+gerador_treino = datagen.flow_from_directory(
+    treino_diretorio,   
+    target_size=(255, 255),
+    color_mode='grayscale',
+    class_mode='binary',
+    batch_size=32,
+    subset='training',
+) 
+
+gerador_val = datagen.flow_from_directory(
+    treino_diretorio,
+    target_size=(255, 255),
+    color_mode='grayscale',
+    batch_size=32,
+    class_mode='binary',
+    subset='validation'
+)
 
 
 """   
@@ -48,4 +71,16 @@ modelocnn = Sequential([
 """" Configuração do otimizador """
 sgd = SGD(learning_rate=0.01, momentum=0.9)
 
-modelocnn.compile(loss='binary_crossentropy', optimizer=sgd)
+modelocnn.compile(loss='binary_crossentropy', optimizer=sgd, metrics=['accuracy'])
+
+modelocnn.fit(
+    gerador_treino,
+    validation_data=gerador_val,
+    epochs=100
+)
+
+
+os.makedirs(os.path.join(base_diretorio), exist_ok=True)
+caminho_modelo = os.path.join("modelocnn", "ModeloCnn_roi.keras")
+modelocnn.save(caminho_modelo)
+
