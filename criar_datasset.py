@@ -8,7 +8,7 @@ diretorio = os.path.dirname(os.path.abspath(__file__))
 imgs_diretorio = os.path.join(diretorio, 'DMID_PNG', '1024', 'TIFF')
 masks_diretorio = os.path.join(diretorio, 'DMID_PNG', '1024', 'MASKS')
 treino_diretorio = os.path.join(diretorio, 'datassetDMID', 'treino')
-dados = os.path.join(diretorio,'Metadata.xlsx ' )
+dados = os.path.join(diretorio,'dadosDMID.xlsx ' )
 
 os.makedirs('datassetDMID/treino', exist_ok=True)
 
