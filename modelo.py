@@ -1,9 +1,7 @@
 import os
-
 from tensorflow.keras.layers import Conv2D, MaxPooling2D, Flatten, Dense, Dropout
-from scikit_learn.model_selection import train_test_split
 from tensorflow.keras.preprocessing.image import ImageDataGenerator
-from tensorflow.keras.optmizers import SGD
+from tensorflow.keras.optimizers import SGD
 from tensorflow.keras.models import Sequential
 
 base_diretorio = os.path.dirname(os.path.abspath(__file__))
@@ -67,11 +65,11 @@ modelocnn = Sequential([
 
  Dense(1, activation = 'sigmoid')   
 ])
-# [0.24]]
 """" Configuração do otimizador """
 sgd = SGD(learning_rate=0.01, momentum=0.9)
 
 modelocnn.compile(loss='binary_crossentropy', optimizer=sgd, metrics=['accuracy'])
+
 
 modelocnn.fit(
     gerador_treino,
