@@ -1,9 +1,0 @@
-tensorflow
-keras
-keras-tuner
-opencv-python
-numpy
-pandas
-openpyxl
-streamlit
-matplotlib
