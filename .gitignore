@@ -1,0 +1,18 @@
+
+**/venv/
+
+.env/
+__pycache__/
+
+# IGNORAR
+
+**/maquinavirtual/
+
+DMID_PNG/
+
+datassetModelo/
+datassetModelo/treino
+datassetModelo/validacao
+modelocnn/
+Datassets/DMID_PNG/
+Datassets/MIAS/

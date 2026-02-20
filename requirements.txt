@@ -1,0 +1,11 @@
+tensorflow
+keras
+keras-tuner
+opencv-python
+numpy
+scikit-learn
+pandas
+openpyxl
+streamlit
+matplotlib
+scipy
