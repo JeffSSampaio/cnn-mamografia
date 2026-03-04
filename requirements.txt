@@ -9,3 +9,5 @@ openpyxl
 streamlit
 matplotlib
 scipy
+kagglehub
+xlsxwriter
