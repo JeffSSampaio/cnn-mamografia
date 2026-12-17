@@ -1,0 +1,24 @@
+﻿md5,n,arquivos,subconjuntos,classes,bases,entre_subconjuntos,classes_conflitantes
+023ee5b6527d7ad09a4f5b72fc12a2d6,2,datasseBalanceado/treino/Benigno/IMG067_full.png || datasseBalanceado/treino/Maligno/IMG067_full.png,treino,Benigno+Maligno,DMID,False,True
+08bf378293043239563d554790a87e2a,2,datasseBalanceado/treino/Benigno/IMG140_full.png || datasseBalanceado/treino/Maligno/IMG140_full.png,treino,Benigno+Maligno,DMID,False,True
+09832936b4a4cf3b749ada0204fc10e8,2,datasseBalanceado/treino/Benigno/IMG001_full.png || datasseBalanceado/treino/Maligno/IMG001_full.png,treino,Benigno+Maligno,DMID,False,True
+1d8d86461c1825a993046ba98eed1917,2,datasseBalanceado/teste/Benigno/IMG061_full.png || datasseBalanceado/validacao/Maligno/IMG061_full.png,teste+validacao,Benigno+Maligno,DMID,True,True
+270e837f3e2c370fc4e2068d0e8179a8,2,datasseBalanceado/treino/Benigno/2017_BC011081_ CC_R.png || datasseBalanceado/validacao/Benigno/2017_BC011081_ CC_R_1.png,treino+validacao,Benigno,KAU,True,False
+31d12bab96cc99692ff7eae0e7be44bf,2,datasseBalanceado/treino/Benigno/IMG065_full.png || datasseBalanceado/treino/Maligno/IMG065_full.png,treino,Benigno+Maligno,DMID,False,True
+485448fd7ed659f72a85dab368fca249,2,datasseBalanceado/treino/Maligno/IMG159_full.png || datasseBalanceado/validacao/Benigno/IMG159_full.png,treino+validacao,Benigno+Maligno,DMID,True,True
+4fa651922b2026fa1c94df696f490adc,2,datasseBalanceado/treino/Benigno/IMG446_full.png || datasseBalanceado/treino/Maligno/IMG446_full.png,treino,Benigno+Maligno,DMID,False,True
+514a86e82b46fefd82f83e503fcce3c0,2,datasseBalanceado/treino/Benigno/IMG161_full.png || datasseBalanceado/validacao/Maligno/IMG161_full.png,treino+validacao,Benigno+Maligno,DMID,True,True
+6654bb69d25ff72a868aa9afd297f7d5,2,datasseBalanceado/teste/Benigno/2019_BC0025182_ MLO_R_1.png || datasseBalanceado/treino/Benigno/2019_BC0025182_ MLO_R.png,teste+treino,Benigno,KAU,True,False
+6cb1bf591cb50323162297a67def43fd,2,datasseBalanceado/treino/Maligno/IMG025_full.png || datasseBalanceado/validacao/Benigno/IMG025_full.png,treino+validacao,Benigno+Maligno,DMID,True,True
+79bccbb96b25985ba1315d932f81ba5e,2,datasseBalanceado/treino/Benigno/IMG274_full.png || datasseBalanceado/treino/Maligno/IMG274_full.png,treino,Benigno+Maligno,DMID,False,True
+7e3c00c66a77029a75dcb216c9532725,2,datasseBalanceado/treino/Benigno/IMG470_full.png || datasseBalanceado/treino/Maligno/IMG470_full.png,treino,Benigno+Maligno,DMID,False,True
+a70583831cba9b71f7f41a05b2992cc3,2,datasseBalanceado/teste/Maligno/IMG421_full.png || datasseBalanceado/treino/Benigno/IMG421_full.png,teste+treino,Benigno+Maligno,DMID,True,True
+bb14bba8967289afd27ceaae01f0568c,2,datasseBalanceado/treino/Benigno/IMG024_full.png || datasseBalanceado/treino/Maligno/IMG024_full.png,treino,Benigno+Maligno,DMID,False,True
+c018ec24b82e55e273dbdd9199c37d48,2,datasseBalanceado/treino/Benigno/IMG445_full.png || datasseBalanceado/treino/Maligno/IMG445_full.png,treino,Benigno+Maligno,DMID,False,True
+c2c485c8fa5ee549c5e98671d1df0f5f,2,datasseBalanceado/treino/Benigno/IMG142_full.png || datasseBalanceado/treino/Maligno/IMG142_full.png,treino,Benigno+Maligno,DMID,False,True
+c432a5a351dacc1df30cb55dc547ddaa,2,datasseBalanceado/teste/Maligno/IMG419_full.png || datasseBalanceado/treino/Benigno/IMG419_full.png,teste+treino,Benigno+Maligno,DMID,True,True
+e407f4e44b07a297696cbd1c1662031f,2,datasseBalanceado/treino/Maligno/IMG068_full.png || datasseBalanceado/validacao/Benigno/IMG068_full.png,treino+validacao,Benigno+Maligno,DMID,True,True
+e44337ca1fa3de34eb833686b7157afa,2,datasseBalanceado/treino/Benigno/MDB144.png || datasseBalanceado/treino/Maligno/MDB144.png,treino,Benigno+Maligno,MIAS,False,True
+e6f954947cf9d0bb7ac0ff090c95b640,2,datasseBalanceado/treino/Maligno/IMG469_full.png || datasseBalanceado/validacao/Benigno/IMG469_full.png,treino+validacao,Benigno+Maligno,DMID,True,True
+fb27b83393677f76f2a363040b2916f6,2,datasseBalanceado/treino/Benigno/IMG201_full.png || datasseBalanceado/treino/Maligno/IMG201_full.png,treino,Benigno+Maligno,DMID,False,True
+ff67240e7b104c2c8a04cd8249f69518,2,datasseBalanceado/validacao/Benigno/IMG475_full.png || datasseBalanceado/validacao/Maligno/IMG475_full.png,validacao,Benigno+Maligno,DMID,False,True

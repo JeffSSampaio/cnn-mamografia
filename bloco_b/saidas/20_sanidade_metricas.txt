@@ -1,0 +1,195 @@
+=== TAREFA 1: AMBIENTE (execução de verificação, venv bloco_b/venv_bb) ===
+platform: Windows-10-10.0.22631-SP0
+python: 3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]
+tf.__version__, GPUs: 2.20.0 []
+keras: 3.12.0
+tf build info: {'is_cuda_build': False, 'is_rocm_build': False, 'is_tensorrt_build': False, 'msvcp_dll_names': 'msvcp140.dll,msvcp140_1.dll'}
+tf.test.is_built_with_cuda(): False
+
+=== TAREFA 2a: normalização ===
+treino: rescale=0.00392156862745098 featurewise_center=False samplewise_center=False featurewise_std=False samplewise_std=False preprocessing_function=None
+validacao: rescale=0.00392156862745098 featurewise_center=False samplewise_center=False featurewise_std=False samplewise_std=False preprocessing_function=None
+teste: rescale=0.00392156862745098 featurewise_center=False samplewise_center=False featurewise_std=False samplewise_std=False preprocessing_function=None
+lote de teste: dtype float32 min 0.0 max 1.0 shape (32, 224, 224, 1)
+
+=== TAREFA 2b: class_indices ===
+train_gen.class_indices = {'Benigno': 0, 'Maligno': 1, 'Sem_Tumor': 2}
+val_gen.class_indices   = {'Benigno': 0, 'Maligno': 1, 'Sem_Tumor': 2}
+test_gen.class_indices  = {'Benigno': 0, 'Maligno': 1, 'Sem_Tumor': 2}
+Idênticos: True
+
+=== TAREFA 2c: shuffle ===
+gerador_treino.shuffle = True
+gerador_val.shuffle    = True (modelo.py L63-69 não passa shuffle -> padrão True)
+gerador_teste.shuffle  = False
+
+=== TAREFA 4 (complemento): pesos de classe (compute_class_weight balanced) ===
+contagem treino: [431, 214, 284] | val: [92, 45, 61] | teste: [94, 47, 62]
+class_weights = {0: 0.7184841453982985, 1: 1.4470404984423677, 2: 1.09037558685446}
+
+=== TAREFA 3: model.summary() de modelocnn/ModeloCnn.keras (cópia) ===
+Model: "sequential"
+┌────────────────────────────────────────────────┬─────────────────────────────
+│ Layer (type)                                   │ Output Shape                
+├────────────────────────────────────────────────┼─────────────────────────────
+│ conv2d (Conv2D)                                │ (None, 224, 224, 32)        
+├────────────────────────────────────────────────┼─────────────────────────────
+│ batch_normalization (BatchNormalization)       │ (None, 224, 224, 32)        
+├────────────────────────────────────────────────┼─────────────────────────────
+│ conv2d_1 (Conv2D)                              │ (None, 224, 224, 32)        
+├────────────────────────────────────────────────┼─────────────────────────────
+│ batch_normalization_1 (BatchNormalization)     │ (None, 224, 224, 32)        
+├────────────────────────────────────────────────┼─────────────────────────────
+│ max_pooling2d (MaxPooling2D)                   │ (None, 112, 112, 32)        
+├────────────────────────────────────────────────┼─────────────────────────────
+│ dropout (Dropout)                              │ (None, 112, 112, 32)        
+├────────────────────────────────────────────────┼─────────────────────────────
+│ conv2d_2 (Conv2D)                              │ (None, 112, 112, 64)        
+├────────────────────────────────────────────────┼─────────────────────────────
+│ batch_normalization_2 (BatchNormalization)     │ (None, 112, 112, 64)        
+├────────────────────────────────────────────────┼─────────────────────────────
+│ conv2d_3 (Conv2D)                              │ (None, 112, 112, 64)        
+├────────────────────────────────────────────────┼─────────────────────────────
+│ batch_normalization_3 (BatchNormalization)     │ (None, 112, 112, 64)        
+├────────────────────────────────────────────────┼─────────────────────────────
+│ max_pooling2d_1 (MaxPooling2D)                 │ (None, 56, 56, 64)          
+├────────────────────────────────────────────────┼─────────────────────────────
+│ dropout_1 (Dropout)                            │ (None, 56, 56, 64)          
+├────────────────────────────────────────────────┼─────────────────────────────
+│ global_average_pooling2d                       │ (None, 64)                  
+│ (GlobalAveragePooling2D)                       │                             
+├────────────────────────────────────────────────┼─────────────────────────────
+│ dense (Dense)                                  │ (None, 128)                 
+├────────────────────────────────────────────────┼─────────────────────────────
+│ dropout_2 (Dropout)                            │ (None, 128)                 
+├────────────────────────────────────────────────┼─────────────────────────────
+│ dense_1 (Dense)                                │ (None, 3)                   
+└────────────────────────────────────────────────┴─────────────────────────────
+ Total params: 222,635 (869.67 KB)
+ Trainable params: 74,083 (289.39 KB)
+ Non-trainable params: 384 (1.50 KB)
+ Optimizer params: 148,168 (578.79 KB)
+
+parâmetros treináveis: 74083 | não treináveis: 384 | total: 74467
+optimizer salvo: {'name': 'adam', 'learning_rate': 3.7500001781154424e-05, 'beta_1': 0.9, 'beta_2': 0.999, 'epsilon': 1e-07, 'amsgrad': False}
+optimizer.iterations salvas (nº de passos de treino): 480
+
+=== TAREFA 8: predições reais com o modelo salvo ===
+Teste: matriz recalculada = [[91, 3, 0], [43, 4, 0], [58, 4, 0]] | esperada = [[91, 3, 0], [43, 4, 0], [58, 4, 0]] | BATE: True
+Validação (shuffle=False): matriz = [[91, 1, 0], [42, 3, 0], [54, 7, 0]] | esperada (artigo) = [[88, 4, 0], [41, 4, 0], [58, 3, 0]] | BATE: False
+  distribuição prevista na validação (correta): {'Benigno': 187, 'Maligno': 11, 'Sem_Tumor': 0}
+  distribuição prevista no teste: {'Benigno': 192, 'Maligno': 11, 'Sem_Tumor': 0}
+  somas das colunas da matriz do artigo (=distribuição prevista, invariante à ordem): [187, 11, 0]
+  somas das linhas da matriz do artigo (=suporte real): [92, 45, 61]
+
+--- Reprodução do procedimento ORIGINAL (gerador_val com shuffle=True; y_true = gerador_val.classes) ---
+  repetição 0 (seed 42): matriz = [[88, 4, 0], [44, 1, 0], [55, 6, 0]] | acc = 0.4495
+  repetição 1 (seed 43): matriz = [[86, 6, 0], [43, 2, 0], [58, 3, 0]] | acc = 0.4444
+  repetição 2 (seed 44): matriz = [[84, 8, 0], [42, 3, 0], [61, 0, 0]] | acc = 0.4394
+  repetição 3 (seed 45): matriz = [[90, 2, 0], [39, 6, 0], [58, 3, 0]] | acc = 0.4848
+  repetição 4 (seed 46): matriz = [[88, 4, 0], [39, 6, 0], [60, 1, 0]] | acc = 0.4747
+  -> as linhas mudam a cada embaralhamento; as colunas somam sempre [187, 11, 0]
+
+Tabela de métricas:
+                                                                    0                                                  1                                                2                                                3
+conjunto                          teste (modelo salvo, shuffle=False)  validacao CORRIGIDA (modelo salvo, shuffle=False)                     validacao (matriz publicada)                         teste (matriz publicada)
+n                                                                 203                                                198                                              198                                              203
+acuracia                                                      0.46798                                           0.474747                                         0.464646                                          0.46798
+acuracia_balanceada                                          0.351064                                           0.351932                                          0.34847                                         0.351064
+f1_macro                                                     0.258098                                           0.253158                                         0.257894                                         0.258098
+kappa                                                        0.031797                                           0.042455                                         0.024041                                         0.031797
+previsoes_por_classe  {'Benigno': 192, 'Maligno': 11, 'Sem_Tumor': 0}    {'Benigno': 187, 'Maligno': 11, 'Sem_Tumor': 0}  {'Benigno': 187, 'Maligno': 11, 'Sem_Tumor': 0}  {'Benigno': 192, 'Maligno': 11, 'Sem_Tumor': 0}
+precisao_Benigno                                             0.473958                                           0.486631                                         0.470588                                         0.473958
+revocacao_Benigno                                            0.968085                                            0.98913                                         0.956522                                         0.968085
+f1_Benigno                                                   0.636364                                            0.65233                                         0.630824                                         0.636364
+suporte_Benigno                                                    94                                                 92                                               92                                               94
+precisao_Maligno                                             0.363636                                           0.272727                                         0.363636                                         0.363636
+revocacao_Maligno                                            0.085106                                           0.066667                                         0.088889                                         0.085106
+f1_Maligno                                                   0.137931                                           0.107143                                         0.142857                                         0.137931
+suporte_Maligno                                                    47                                                 45                                               45                                               47
+precisao_Sem_Tumor                                                0.0                                                0.0                                              0.0                                              0.0
+revocacao_Sem_Tumor                                               0.0                                                0.0                                              0.0                                              0.0
+f1_Sem_Tumor                                                      0.0                                                0.0                                              0.0                                              0.0
+suporte_Sem_Tumor                                                  62                                                 61                                               61                                               62
+
+classification_report validação corrigida:
+              precision    recall  f1-score   support
+
+     Benigno     0.4866    0.9891    0.6523        92
+     Maligno     0.2727    0.0667    0.1071        45
+   Sem_Tumor     0.0000    0.0000    0.0000        61
+
+    accuracy                         0.4747       198
+   macro avg     0.2531    0.3519    0.2532       198
+weighted avg     0.2881    0.4747    0.3275       198
+
+classification_report teste:
+              precision    recall  f1-score   support
+
+     Benigno     0.4740    0.9681    0.6364        94
+     Maligno     0.3636    0.0851    0.1379        47
+   Sem_Tumor     0.0000    0.0000    0.0000        62
+
+    accuracy                         0.4680       203
+   macro avg     0.2792    0.3511    0.2581       203
+weighted avg     0.3037    0.4680    0.3266       203
+
+
+=== TAREFA 2f: EarlyStopping (do histórico em planilhas/resultados_treinamento_2026-03-03_13-53-10.xlsx) ===
+ accuracy     loss  val_accuracy  val_loss  learning_rate  epoch
+ 0.455328 1.087919      0.474747  1.092691       0.000300      1
+ 0.527449 0.997719      0.464646  1.106081       0.000300      2
+ 0.544672 0.972661      0.464646  1.191584       0.000300      3
+ 0.539290 0.953391      0.323232  1.385972       0.000300      4
+ 0.561895 0.949685      0.227273  1.645281       0.000300      5
+ 0.517761 0.945433      0.227273  1.913358       0.000300      6
+ 0.565124 0.911357      0.227273  2.159063       0.000150      7
+ 0.570506 0.914887      0.227273  2.412951       0.000150      8
+ 0.553283 0.918716      0.227273  2.549255       0.000150      9
+ 0.570506 0.911273      0.227273  2.846833       0.000150     10
+ 0.579117 0.922098      0.227273  2.756898       0.000150     11
+ 0.594187 0.911881      0.227273  2.746051       0.000075     12
+ 0.589882 0.916320      0.227273  2.634421       0.000075     13
+ 0.583423 0.909188      0.227273  2.458887       0.000075     14
+ 0.569430 0.916650      0.227273  2.316660       0.000075     15
+ 0.575888 0.893206      0.227273  1.997889       0.000075     16
+épocas executadas: 16 | melhor val_accuracy (primeira ocorrência do máximo, mode=max): época 1 = 0.474747
+acurácia de validação recalculada com o modelo salvo e shuffle=False: 0.474747 (= 94/198)
+
+=== Modelo preliminar modelocnn/Modelo.keras (cópia) ===
+Model: "sequential"
+┌────────────────────────────────────────────────┬─────────────────────────────
+│ Layer (type)                                   │ Output Shape                
+├────────────────────────────────────────────────┼─────────────────────────────
+│ conv2d (Conv2D)                                │ (None, 220, 220, 16)        
+├────────────────────────────────────────────────┼─────────────────────────────
+│ batch_normalization (BatchNormalization)       │ (None, 220, 220, 16)        
+├────────────────────────────────────────────────┼─────────────────────────────
+│ max_pooling2d (MaxPooling2D)                   │ (None, 110, 110, 16)        
+├────────────────────────────────────────────────┼─────────────────────────────
+│ dropout (Dropout)                              │ (None, 110, 110, 16)        
+├────────────────────────────────────────────────┼─────────────────────────────
+│ conv2d_1 (Conv2D)                              │ (None, 106, 106, 32)        
+├────────────────────────────────────────────────┼─────────────────────────────
+│ batch_normalization_1 (BatchNormalization)     │ (None, 106, 106, 32)        
+├────────────────────────────────────────────────┼─────────────────────────────
+│ max_pooling2d_1 (MaxPooling2D)                 │ (None, 53, 53, 32)          
+├────────────────────────────────────────────────┼─────────────────────────────
+│ dropout_1 (Dropout)                            │ (None, 53, 53, 32)          
+├────────────────────────────────────────────────┼─────────────────────────────
+│ global_average_pooling2d                       │ (None, 32)                  
+│ (GlobalAveragePooling2D)                       │                             
+├────────────────────────────────────────────────┼─────────────────────────────
+│ dense (Dense)                                  │ (None, 64)                  
+├────────────────────────────────────────────────┼─────────────────────────────
+│ dropout_2 (Dropout)                            │ (None, 64)                  
+├────────────────────────────────────────────────┼─────────────────────────────
+│ dense_1 (Dense)                                │ (None, 3)                   
+└────────────────────────────────────────────────┴─────────────────────────────
+ Total params: 47,051 (183.80 KB)
+ Trainable params: 15,651 (61.14 KB)
+ Non-trainable params: 96 (384.00 B)
+ Optimizer params: 31,304 (122.29 KB)
+
+optimizer: {'name': 'adam', 'learning_rate': 9.999999974752427e-07} | iterations: 1600
+FIM

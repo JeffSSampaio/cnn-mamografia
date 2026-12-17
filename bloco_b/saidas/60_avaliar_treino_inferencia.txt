@@ -1,0 +1,77 @@
+=== T1: AVALIAÇÃO DO MODELO DA 1ª ÉPOCA EM MODO DE INFERÊNCIA SOBRE O TREINO ===
+Data/hora da execução: 2026-12-16T16:18:43.022029
+Plataforma: Windows-10-10.0.22631-SP0
+Python: 3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]
+TensorFlow: 2.20.0 | GPUs: []
+Keras: 3.12.0
+NumPy: 2.2.6
+Pandas: 2.3.3
+Scikit-learn: 1.7.2
+
+Arquivo de modelo: D:\Jeff Junior\backup2026\Trabalhos Facul\fapemaProjeto\cnn-mamografia\modelocnn\ModeloCnn.keras
+SHA-256 ModeloCnn.keras (antes): 97e38a1f9728f2820a940622cd69a2b8bca7940c2371dfd288c21f40576d4b50
+
+class_indices validação: {'Benigno': 0, 'Maligno': 1, 'Sem_Tumor': 2}
+class_indices teste    : {'Benigno': 0, 'Maligno': 1, 'Sem_Tumor': 2}
+class_indices treino   : {'Benigno': 0, 'Maligno': 1, 'Sem_Tumor': 2}
+
+--- PASSO T1.2: VALIDAÇÃO DO PIPELINE NO CONJUNTO DE VALIDAÇÃO (n=198) ---
+Acurácia validação: 94/198 = 0.474747 | loss = 1.092691
+Acurácia balanceada: 0.351932 | F1-macro: 0.253158 | Kappa: 0.042455
+Distribuição prevista: {'Benigno': 187, 'Maligno': 11, 'Sem_Tumor': 0}
+Matriz de confusão validação: [[91, 1, 0], [42, 3, 0], [54, 7, 0]]
+Por classe (Tabela 5): {
+  "Benigno": {
+    "precisao": 0.48663101604278075,
+    "revocacao": 0.9891304347826086,
+    "f1": 0.6523297491039427,
+    "suporte": 92
+  },
+  "Maligno": {
+    "precisao": 0.2727272727272727,
+    "revocacao": 0.06666666666666667,
+    "f1": 0.10714285714285714,
+    "suporte": 45
+  },
+  "Sem_Tumor": {
+    "precisao": 0.0,
+    "revocacao": 0.0,
+    "f1": 0.0,
+    "suporte": 61
+  }
+}
+Max |predict - modelo(x, training=False)|: 0.0
+VALIDAÇÃO DO PIPELINE: APROVADA (reproduziu exatamente 94/198 = 0,474747 e Tabelas 3, 5 e 6).
+Conferência adicional no teste: 95/203 = 0.467980 (Tabela 4 reproduzida 100%).
+
+--- PASSO T1.1/T1.3: AVALIAÇÃO NO CONJUNTO DE TREINO EM MODO DE INFERÊNCIA (n=929, training=False, sem augmentation) ---
+Acurácia treino (inferência): 428/929 = 0.460710 (46.07%)
+Classificador majoritário no treino (sempre Benigno): 431/929 = 0.463940 (46.39%)
+Loss evaluate no treino (inferência): 1.092929
+Acurácia balanceada: 0.340424 | F1-macro: 0.242309 | Kappa de Cohen: 0.019724
+Distribuição real no treino    : {'Benigno': 431, 'Maligno': 214, 'Sem_Tumor': 284}
+Distribuição prevista no treino: {'Benigno': 873, 'Maligno': 56, 'Sem_Tumor': 0}
+Matriz de confusão no treino (linhas=real [Benigno, Maligno, Sem_Tumor], colunas=previsto):
+  Benigno   : [416, 15, 0]
+  Maligno   : [202, 12, 0]
+  Sem_Tumor : [255, 29, 0]
+
+Relatório de classificação no treino (modo de inferência):
+              precision    recall  f1-score   support
+
+     Benigno     0.4765    0.9652    0.6380       431
+     Maligno     0.2143    0.0561    0.0889       214
+   Sem_Tumor     0.0000    0.0000    0.0000       284
+
+    accuracy                         0.4607       929
+   macro avg     0.2303    0.3404    0.2423       929
+weighted avg     0.2704    0.4607    0.3165       929
+
+Max |predict - modelo(x, training=False)| no treino: 0.0
+SHA-256 ModeloCnn.keras (depois): 97e38a1f9728f2820a940622cd69a2b8bca7940c2371dfd288c21f40576d4b50
+
+Arquivos gerados:
+ - D:\Jeff Junior\backup2026\Trabalhos Facul\fapemaProjeto\cnn-mamografia\bloco_b\saidas\60_avaliar_treino_inferencia.txt
+ - D:\Jeff Junior\backup2026\Trabalhos Facul\fapemaProjeto\cnn-mamografia\bloco_b\saidas\60_avaliar_treino_inferencia.json
+ - D:\Jeff Junior\backup2026\Trabalhos Facul\fapemaProjeto\cnn-mamografia\bloco_b\csv\60_predicoes_treino_inferencia.csv
+FIM

@@ -1,0 +1,76 @@
+2026-11-23 16:06:18.398216: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-11-23 16:06:43.029544: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+TF 2.20.0 []
+Found 929 images belonging to 3 classes.
+Found 198 images belonging to 3 classes.
+Found 198 images belonging to 3 classes.
+Found 203 images belonging to 3 classes.
+2026-11-23 16:06:59.382801: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+Epoch 1/50
+{"epoch": 1, "tempo_epoca_s": 171.53, "accuracy": 0.4456404745578766, "loss": 1.0619877576828003, "val_accuracy": 0.46464645862579346, "val_loss": 1.082292079925537, "learning_rate": 0.0003000000142492354, "val_prev_Benigno": 198, "val_prev_Maligno": 0, "val_prev_Sem_Tumor": 0, "val_acc_recalc_shuffleFalse": 0.46464646464646464}
+30/30 - 179s - 6s/step - accuracy: 0.4456 - loss: 1.0620 - val_accuracy: 0.4646 - val_loss: 1.0823 - learning_rate: 3.0000e-04
+Epoch 2/50
+{"epoch": 2, "tempo_epoca_s": 153.44, "accuracy": 0.533907413482666, "loss": 0.9780616760253906, "val_accuracy": 0.46464645862579346, "val_loss": 1.111603021621704, "learning_rate": 0.0003000000142492354, "val_prev_Benigno": 198, "val_prev_Maligno": 0, "val_prev_Sem_Tumor": 0, "val_acc_recalc_shuffleFalse": 0.46464646464646464}
+30/30 - 160s - 5s/step - accuracy: 0.5339 - loss: 0.9781 - val_accuracy: 0.4646 - val_loss: 1.1116 - learning_rate: 3.0000e-04
+Epoch 3/50
+{"epoch": 3, "tempo_epoca_s": 155.2, "accuracy": 0.5597416758537292, "loss": 0.9443702697753906, "val_accuracy": 0.22727273404598236, "val_loss": 1.2505122423171997, "learning_rate": 0.0003000000142492354, "val_prev_Benigno": 0, "val_prev_Maligno": 198, "val_prev_Sem_Tumor": 0, "val_acc_recalc_shuffleFalse": 0.22727272727272727}
+30/30 - 162s - 5s/step - accuracy: 0.5597 - loss: 0.9444 - val_accuracy: 0.2273 - val_loss: 1.2505 - learning_rate: 3.0000e-04
+Epoch 4/50
+{"epoch": 4, "tempo_epoca_s": 157.37, "accuracy": 0.5597416758537292, "loss": 0.9361044764518738, "val_accuracy": 0.22727273404598236, "val_loss": 1.4517717361450195, "learning_rate": 0.0003000000142492354, "val_prev_Benigno": 0, "val_prev_Maligno": 198, "val_prev_Sem_Tumor": 0, "val_acc_recalc_shuffleFalse": 0.22727272727272727}
+30/30 - 164s - 5s/step - accuracy: 0.5597 - loss: 0.9361 - val_accuracy: 0.2273 - val_loss: 1.4518 - learning_rate: 3.0000e-04
+Epoch 5/50
+{"epoch": 5, "tempo_epoca_s": 154.5, "accuracy": 0.5026910901069641, "loss": 0.950885534286499, "val_accuracy": 0.469696968793869, "val_loss": 1.7101649045944214, "learning_rate": 0.0003000000142492354, "val_prev_Benigno": 155, "val_prev_Maligno": 43, "val_prev_Sem_Tumor": 0, "val_acc_recalc_shuffleFalse": 0.4696969696969697}
+30/30 - 161s - 5s/step - accuracy: 0.5027 - loss: 0.9509 - val_accuracy: 0.4697 - val_loss: 1.7102 - learning_rate: 3.0000e-04
+Epoch 6/50
+
+Epoch 6: ReduceLROnPlateau reducing learning rate to 0.0001500000071246177.
+{"epoch": 6, "tempo_epoca_s": 155.41, "accuracy": 0.5823466181755066, "loss": 0.9353317022323608, "val_accuracy": 0.22727273404598236, "val_loss": 2.0882186889648438, "learning_rate": 0.0003000000142492354, "val_prev_Benigno": 0, "val_prev_Maligno": 198, "val_prev_Sem_Tumor": 0, "val_acc_recalc_shuffleFalse": 0.22727272727272727}
+30/30 - 163s - 5s/step - accuracy: 0.5823 - loss: 0.9353 - val_accuracy: 0.2273 - val_loss: 2.0882 - learning_rate: 3.0000e-04
+Epoch 7/50
+{"epoch": 7, "tempo_epoca_s": 153.39, "accuracy": 0.5823466181755066, "loss": 0.9142124652862549, "val_accuracy": 0.22727273404598236, "val_loss": 2.352877616882324, "learning_rate": 0.0001500000071246177, "val_prev_Benigno": 0, "val_prev_Maligno": 198, "val_prev_Sem_Tumor": 0, "val_acc_recalc_shuffleFalse": 0.22727272727272727}
+30/30 - 161s - 5s/step - accuracy: 0.5823 - loss: 0.9142 - val_accuracy: 0.2273 - val_loss: 2.3529 - learning_rate: 1.5000e-04
+Epoch 8/50
+{"epoch": 8, "tempo_epoca_s": 154.27, "accuracy": 0.5737351775169373, "loss": 0.9170488119125366, "val_accuracy": 0.22727273404598236, "val_loss": 2.487204074859619, "learning_rate": 0.0001500000071246177, "val_prev_Benigno": 0, "val_prev_Maligno": 198, "val_prev_Sem_Tumor": 0, "val_acc_recalc_shuffleFalse": 0.22727272727272727}
+30/30 - 161s - 5s/step - accuracy: 0.5737 - loss: 0.9170 - val_accuracy: 0.2273 - val_loss: 2.4872 - learning_rate: 1.5000e-04
+Epoch 9/50
+{"epoch": 9, "tempo_epoca_s": 152.29, "accuracy": 0.5823466181755066, "loss": 0.9126570224761963, "val_accuracy": 0.22727273404598236, "val_loss": 2.539405345916748, "learning_rate": 0.0001500000071246177, "val_prev_Benigno": 0, "val_prev_Maligno": 198, "val_prev_Sem_Tumor": 0, "val_acc_recalc_shuffleFalse": 0.22727272727272727}
+30/30 - 159s - 5s/step - accuracy: 0.5823 - loss: 0.9127 - val_accuracy: 0.2273 - val_loss: 2.5394 - learning_rate: 1.5000e-04
+Epoch 10/50
+{"epoch": 10, "tempo_epoca_s": 151.5, "accuracy": 0.5931108593940735, "loss": 0.9061124324798584, "val_accuracy": 0.22727273404598236, "val_loss": 2.4789443016052246, "learning_rate": 0.0001500000071246177, "val_prev_Benigno": 0, "val_prev_Maligno": 198, "val_prev_Sem_Tumor": 0, "val_acc_recalc_shuffleFalse": 0.22727272727272727}
+30/30 - 158s - 5s/step - accuracy: 0.5931 - loss: 0.9061 - val_accuracy: 0.2273 - val_loss: 2.4789 - learning_rate: 1.5000e-04
+Epoch 11/50
+
+Epoch 11: ReduceLROnPlateau reducing learning rate to 7.500000356230885e-05.
+{"epoch": 11, "tempo_epoca_s": 151.07, "accuracy": 0.5758880376815796, "loss": 0.9111813902854919, "val_accuracy": 0.22727273404598236, "val_loss": 2.572573661804199, "learning_rate": 0.0001500000071246177, "val_prev_Benigno": 0, "val_prev_Maligno": 198, "val_prev_Sem_Tumor": 0, "val_acc_recalc_shuffleFalse": 0.22727272727272727}
+30/30 - 158s - 5s/step - accuracy: 0.5759 - loss: 0.9112 - val_accuracy: 0.2273 - val_loss: 2.5726 - learning_rate: 1.5000e-04
+Epoch 12/50
+{"epoch": 12, "tempo_epoca_s": 153.21, "accuracy": 0.5866523385047913, "loss": 0.9060938358306885, "val_accuracy": 0.22727273404598236, "val_loss": 2.454240322113037, "learning_rate": 7.500000356230885e-05, "val_prev_Benigno": 0, "val_prev_Maligno": 198, "val_prev_Sem_Tumor": 0, "val_acc_recalc_shuffleFalse": 0.22727272727272727}
+30/30 - 161s - 5s/step - accuracy: 0.5867 - loss: 0.9061 - val_accuracy: 0.2273 - val_loss: 2.4542 - learning_rate: 7.5000e-05
+Epoch 13/50
+{"epoch": 13, "tempo_epoca_s": 152.75, "accuracy": 0.5726587772369385, "loss": 0.8993396759033203, "val_accuracy": 0.22727273404598236, "val_loss": 2.3353707790374756, "learning_rate": 7.500000356230885e-05, "val_prev_Benigno": 0, "val_prev_Maligno": 198, "val_prev_Sem_Tumor": 0, "val_acc_recalc_shuffleFalse": 0.22727272727272727}
+30/30 - 159s - 5s/step - accuracy: 0.5727 - loss: 0.8993 - val_accuracy: 0.2273 - val_loss: 2.3354 - learning_rate: 7.5000e-05
+Epoch 14/50
+{"epoch": 14, "tempo_epoca_s": 147.66, "accuracy": 0.5952637195587158, "loss": 0.8914957642555237, "val_accuracy": 0.22727273404598236, "val_loss": 2.263734817504883, "learning_rate": 7.500000356230885e-05, "val_prev_Benigno": 0, "val_prev_Maligno": 198, "val_prev_Sem_Tumor": 0, "val_acc_recalc_shuffleFalse": 0.22727272727272727}
+30/30 - 154s - 5s/step - accuracy: 0.5953 - loss: 0.8915 - val_accuracy: 0.2273 - val_loss: 2.2637 - learning_rate: 7.5000e-05
+Epoch 15/50
+{"epoch": 15, "tempo_epoca_s": 147.15, "accuracy": 0.5888051390647888, "loss": 0.9061557054519653, "val_accuracy": 0.22727273404598236, "val_loss": 1.9433261156082153, "learning_rate": 7.500000356230885e-05, "val_prev_Benigno": 0, "val_prev_Maligno": 198, "val_prev_Sem_Tumor": 0, "val_acc_recalc_shuffleFalse": 0.22727272727272727}
+30/30 - 154s - 5s/step - accuracy: 0.5888 - loss: 0.9062 - val_accuracy: 0.2273 - val_loss: 1.9433 - learning_rate: 7.5000e-05
+Epoch 16/50
+
+Epoch 16: ReduceLROnPlateau reducing learning rate to 3.7500001781154424e-05.
+{"epoch": 16, "tempo_epoca_s": 154.96, "accuracy": 0.5705059170722961, "loss": 0.8920094966888428, "val_accuracy": 0.23232322931289673, "val_loss": 1.7611109018325806, "learning_rate": 7.500000356230885e-05, "val_prev_Benigno": 1, "val_prev_Maligno": 197, "val_prev_Sem_Tumor": 0, "val_acc_recalc_shuffleFalse": 0.23232323232323232}
+30/30 - 162s - 5s/step - accuracy: 0.5705 - loss: 0.8920 - val_accuracy: 0.2323 - val_loss: 1.7611 - learning_rate: 7.5000e-05
+Epoch 17/50
+{"epoch": 17, "tempo_epoca_s": 155.09, "accuracy": 0.5898815989494324, "loss": 0.8905269503593445, "val_accuracy": 0.28787878155708313, "val_loss": 1.5407582521438599, "learning_rate": 3.7500001781154424e-05, "val_prev_Benigno": 21, "val_prev_Maligno": 177, "val_prev_Sem_Tumor": 0, "val_acc_recalc_shuffleFalse": 0.2878787878787879}
+30/30 - 162s - 5s/step - accuracy: 0.5899 - loss: 0.8905 - val_accuracy: 0.2879 - val_loss: 1.5408 - learning_rate: 3.7500e-05
+Epoch 18/50
+{"epoch": 18, "tempo_epoca_s": 155.99, "accuracy": 0.5888051390647888, "loss": 0.9018926024436951, "val_accuracy": 0.3737373650074005, "val_loss": 1.3308213949203491, "learning_rate": 3.7500001781154424e-05, "val_prev_Benigno": 70, "val_prev_Maligno": 128, "val_prev_Sem_Tumor": 0, "val_acc_recalc_shuffleFalse": 0.37373737373737376}
+30/30 - 163s - 5s/step - accuracy: 0.5888 - loss: 0.9019 - val_accuracy: 0.3737 - val_loss: 1.3308 - learning_rate: 3.7500e-05
+Epoch 19/50
+{"epoch": 19, "tempo_epoca_s": 154.92, "accuracy": 0.5866523385047913, "loss": 0.8979638814926147, "val_accuracy": 0.40909090638160706, "val_loss": 1.192647933959961, "learning_rate": 3.7500001781154424e-05, "val_prev_Benigno": 89, "val_prev_Maligno": 109, "val_prev_Sem_Tumor": 0, "val_acc_recalc_shuffleFalse": 0.4090909090909091}
+30/30 - 162s - 5s/step - accuracy: 0.5867 - loss: 0.8980 - val_accuracy: 0.4091 - val_loss: 1.1926 - learning_rate: 3.7500e-05
+Epoch 20/50
+{"epoch": 20, "tempo_epoca_s": 158.88, "accuracy": 0.58772873878479, "loss": 0.8870612382888794, "val_accuracy": 0.4191919267177582, "val_loss": 1.1133651733398438, "learning_rate": 3.7500001781154424e-05, "val_prev_Benigno": 106, "val_prev_Maligno": 92, "val_prev_Sem_Tumor": 0, "val_acc_recalc_shuffleFalse": 0.41919191919191917}
+30/30 - 166s - 6s/step - accuracy: 0.5877 - loss: 0.8871 - val_accuracy: 0.4192 - val_loss: 1.1134 - learning_rate: 3.7500e-05
+RESULTADO {"seed": 42, "epocas_executadas": 20, "melhor_epoca_restaurada": 5, "best_val_accuracy": 0.469696968793869, "tempo_total_fit_s": 3232.6, "tempo_medio_epoca_s": 154.5, "validacao": {"acuracia": 0.4696969696969697, "acuracia_balanceada": 0.3785829307568438, "f1_macro": 0.30465587044534415, "kappa": 0.09644052327350161, "matriz": [[82, 10, 0], [34, 11, 0], [39, 22, 0]], "previsoes": [155, 43, 0]}, "teste": {"acuracia": 0.46798029556650245, "acuracia_balanceada": 0.3829787234042554, "f1_macro": 0.3107729162263087, "kappa": 0.10084895213878531, "matriz": [[82, 12, 0], [34, 13, 0], [39, 23, 0]], "previsoes": [155, 48, 0]}}

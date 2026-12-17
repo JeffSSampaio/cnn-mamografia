@@ -1,0 +1,427 @@
+
+
+######## D:\Jeff Junior\backup2026\Trabalhos Facul\fapemaProjeto\cnn-mamografia\planilhas\resultados_treinamento_2026-03-03_00-50-23.xlsx
+
+=== SHEET: Treinamento_03-03-2026_00-50 shape=(20, 6)
+                                           0         1             2         3              4      5
+0    HISTÓRICO DE TREINAMENTO CNN MAMOGRAFIA       NaN           NaN       NaN            NaN    NaN
+1       Dataset: 1007 treino | 323 validação       NaN           NaN       NaN            NaN    NaN
+2                                   accuracy      loss  val_accuracy  val_loss  learning_rate  epoch
+3                                   accuracy      loss  val_accuracy  val_loss  learning_rate  epoch
+4                                   0.362463  1.235238      0.628483  1.085074         0.0003      1
+5                                   0.355511  1.126018      0.551084  1.071699         0.0003      2
+6                                   0.423039  1.102698      0.405573  1.074479         0.0003      3
+7                                   0.436941  1.064778      0.216718  1.091024         0.0003      4
+8                                   0.472691  1.032571      0.167183   1.11668         0.0003      5
+9                                   0.515392   1.00643      0.160991  1.163636         0.0003      6
+10                                   0.51142  0.980092      0.160991  1.208078         0.0003      7
+11                                  0.497517  0.969532      0.160991  1.251474        0.00015      8
+12                                  0.539225   0.96575      0.160991  1.250489        0.00015      9
+13                                  0.548163  0.933216      0.164087  1.258376        0.00015     10
+14                                  0.575968  0.905969      0.167183  1.247937        0.00015     11
+15                                  0.546177  0.916758      0.167183  1.249758        0.00015     12
+16                                  0.564052  0.915913      0.157895  1.244864       0.000075     13
+17                                  0.546177  0.906907      0.164087  1.232218       0.000075     14
+18                                  0.555114  0.923862      0.173375  1.216296       0.000075     15
+19                                  0.545184  0.904896      0.198142  1.216376       0.000075     16
+
+=== SHEET: Resultados_03-03-2026_00-50 shape=(17, 7)
+                                                 0        1        2          3         4          5             6
+0    MATRIZ DE CONFUSÃO - CLASSIFICAÇÃO MAMOGRAFIA      NaN      NaN        NaN       NaN        NaN           NaN
+1                                              NaN      NaN      NaN        NaN       NaN        NaN           NaN
+2                                              NaN  Benigno  Maligno  Sem_Tumor       NaN        NaN           NaN
+3                                          Benigno        1        1         62       NaN        NaN           NaN
+4                                          Maligno        0        0         52       NaN        NaN           NaN
+5                                        Sem_Tumor        6        0        201       NaN        NaN           NaN
+6                                              NaN      NaN      NaN        NaN       NaN        NaN           NaN
+7                                              NaN      NaN      NaN        NaN       NaN        NaN           NaN
+8                                              NaN      NaN      NaN        NaN       NaN        NaN           NaN
+9                                              NaN      NaN      NaN        NaN       NaN        NaN           NaN
+10   RELATÓRIO COMPLETO - PRECISÃO/RECALL/F1-SCORE      NaN      NaN        NaN       NaN        NaN           NaN
+11                                             NaN      NaN      NaN        NaN       NaN        NaN           NaN
+12                                             NaN  Benigno  Maligno  Sem_Tumor  accuracy  macro avg  weighted avg
+13                                       precision    0.143        0      0.638     0.625       0.26         0.437
+14                                          recall    0.016        0      0.971     0.625      0.329         0.625
+15                                        f1-score    0.028        0       0.77     0.625      0.266         0.499
+16                                         support       64       52        207     0.625        323           323
+
+
+######## D:\Jeff Junior\backup2026\Trabalhos Facul\fapemaProjeto\cnn-mamografia\planilhas\resultados_treinamento_2026-03-03_01-37-31.xlsx
+
+=== SHEET: Treinamento_03-03-2026_01-37 shape=(54, 6)
+                                           0         1             2         3              4      5
+0    HISTÓRICO DE TREINAMENTO CNN MAMOGRAFIA       NaN           NaN       NaN            NaN    NaN
+1       Dataset: 1007 treino | 323 validação       NaN           NaN       NaN            NaN    NaN
+2                                   accuracy      loss  val_accuracy  val_loss  learning_rate  epoch
+3                                   accuracy      loss  val_accuracy  val_loss  learning_rate  epoch
+4                                   0.397219   1.11625      0.198142  1.109965         0.0003      1
+5                                   0.372393   1.07624      0.195046  1.137257         0.0003      2
+6                                    0.42999  1.041065      0.198142  1.189691         0.0003      3
+7                                   0.445879  1.016023      0.198142  1.251769         0.0003      4
+8                                   0.473684  0.977154      0.198142  1.331916         0.0003      5
+9                                   0.522344  0.947727      0.198142  1.361107         0.0003      6
+10                                  0.522344  0.930611      0.198142  1.382766        0.00015      7
+11                                   0.51142  0.932235      0.198142  1.392972        0.00015      8
+12                                  0.516385  0.924403      0.198142  1.410581        0.00015      9
+13                                  0.532274  0.920356      0.198142  1.388067        0.00015     10
+14                                  0.522344  0.907683      0.198142  1.401549        0.00015     11
+15                                  0.539225  0.897203      0.198142  1.342512       0.000075     12
+16                                  0.528302  0.891443      0.195046  1.325435       0.000075     13
+17                                  0.535253  0.892155      0.198142  1.299731       0.000075     14
+18                                  0.542205  0.894303      0.201238  1.242786       0.000075     15
+19                                  0.517378  0.902292      0.201238  1.225787       0.000075     16
+20                                  0.545184  0.905811       0.20743  1.191821       0.000038     17
+21                                  0.526316  0.907571      0.210526  1.180398       0.000038     18
+22                                  0.537239  0.885182      0.210526  1.168486       0.000038     19
+23                                  0.541212  0.894967      0.210526  1.164857       0.000038     20
+24                                  0.541212  0.915435      0.213622  1.153424       0.000038     21
+25                                  0.516385  0.891411      0.226006  1.141371       0.000019     22
+26                                  0.527309   0.89638      0.232198   1.13261       0.000019     23
+27                                  0.569017  0.872057      0.232198   1.12721       0.000019     24
+28                                  0.564052  0.887894      0.232198  1.120956       0.000019     25
+29                                  0.530288  0.881821      0.235294  1.114354       0.000019     26
+30                                  0.515392   0.89172      0.235294  1.115679       0.000009     27
+31                                  0.542205  0.879684      0.235294  1.114134       0.000009     28
+32                                  0.536246  0.896548      0.235294  1.113227       0.000009     29
+33                                  0.532274  0.900401       0.23839  1.116664       0.000009     30
+34                                  0.543198  0.883617       0.23839  1.116283       0.000009     31
+35                                  0.521351  0.884559       0.23839    1.1153       0.000005     32
+36                                  0.522344  0.902731       0.23839  1.115156       0.000005     33
+37                                  0.546177  0.877004       0.23839  1.113665       0.000005     34
+38                                  0.550149  0.879971      0.235294  1.112196       0.000005     35
+39                                  0.539225   0.88699      0.235294  1.112392       0.000005     36
+40                                  0.551142   0.89316      0.235294  1.111811       0.000002     37
+41                                  0.535253  0.896516      0.235294  1.110881       0.000002     38
+42                                   0.53426  0.876851      0.235294  1.111354       0.000002     39
+43                                  0.529295  0.882728       0.23839  1.111228       0.000002     40
+44                                  0.521351  0.902395      0.241486  1.110648       0.000002     41
+45                                  0.542205  0.878558      0.235294   1.11134       0.000001     42
+46                                  0.532274  0.869548       0.23839  1.110938       0.000001     43
+47                                  0.554121  0.878844      0.241486  1.109725       0.000001     44
+48                                  0.517378  0.897028      0.241486  1.109342       0.000001     45
+49                                  0.530288  0.888187      0.241486  1.109539       0.000001     46
+50                                  0.525323   0.88305       0.23839  1.110241       0.000001     47
+51                                  0.553128  0.878484       0.23839  1.110474       0.000001     48
+52                                   0.52433   0.88544       0.23839  1.109882       0.000001     49
+53                                  0.531281  0.897793       0.23839  1.110425       0.000001     50
+
+=== SHEET: Resultados_03-03-2026_01-37 shape=(55, 5)
+                                                 0          1        2          3        4
+0    MATRIZ DE CONFUSÃO - CLASSIFICAÇÃO MAMOGRAFIA        NaN      NaN        NaN      NaN
+1                                              NaN        NaN      NaN        NaN      NaN
+2                                              NaN    Benigno  Maligno  Sem_Tumor      NaN
+3                                          Benigno         55        2          7      NaN
+4                                          Maligno         45        0          7      NaN
+5                                        Sem_Tumor        182        2         23      NaN
+6                                              NaN        NaN      NaN        NaN      NaN
+7                                              NaN        NaN      NaN        NaN      NaN
+8                                              NaN        NaN      NaN        NaN      NaN
+9                                              NaN        NaN      NaN        NaN      NaN
+10   RELATÓRIO COMPLETO - PRECISÃO/RECALL/F1-SCORE        NaN      NaN        NaN      NaN
+11                                             NaN        NaN      NaN        NaN      NaN
+12                                             NaN  precision   recall   f1-score  support
+13                                         Benigno      0.195    0.859      0.318       64
+14                                         Maligno          0        0          0       52
+15                                       Sem_Tumor      0.622    0.111      0.189      207
+16                                        accuracy      0.241    0.241      0.241    0.241
+17                                       macro avg      0.272    0.323      0.169      323
+18                                    weighted avg      0.437    0.241      0.184      323
+19                                             NaN        NaN      NaN        NaN      NaN
+20                                             NaN        NaN      NaN        NaN      NaN
+21                                             NaN        NaN      NaN        NaN      NaN
+22                                             NaN        NaN      NaN        NaN      NaN
+23                                             NaN        NaN      NaN        NaN      NaN
+24                                             NaN        NaN      NaN        NaN      NaN
+25                                             NaN        NaN      NaN        NaN      NaN
+26                                             NaN        NaN      NaN        NaN      NaN
+27                                             NaN        NaN      NaN        NaN      NaN
+28                                             NaN        NaN      NaN        NaN      NaN
+29                                             NaN        NaN      NaN        NaN      NaN
+30                                             NaN        NaN      NaN        NaN      NaN
+31                                             NaN        NaN      NaN        NaN      NaN
+32                                             NaN        NaN      NaN        NaN      NaN
+33                                             NaN        NaN      NaN        NaN      NaN
+34                                             NaN        NaN      NaN        NaN      NaN
+35                                             NaN        NaN      NaN        NaN      NaN
+36                                             NaN        NaN      NaN        NaN      NaN
+37                                             NaN  precision   recall   f1-score      NaN
+38                                         Benigno      0.195    0.859      0.318      NaN
+39                                         Maligno          0        0          0      NaN
+40                                       Sem_Tumor      0.622    0.111      0.189      NaN
+41                                             NaN        NaN      NaN        NaN      NaN
+42                                             NaN        NaN      NaN        NaN      NaN
+43                                             NaN        NaN      NaN        NaN      NaN
+44                                             NaN        NaN      NaN        NaN      NaN
+45                                             NaN        NaN      NaN        NaN      NaN
+46                                             NaN        NaN      NaN        NaN      NaN
+47                                             NaN        NaN      NaN        NaN      NaN
+48                                             NaN        NaN      NaN        NaN      NaN
+49                                             NaN        NaN      NaN        NaN      NaN
+50                                         RESUMO         NaN      NaN        NaN      NaN
+51                                             NaN        NaN      NaN        NaN      NaN
+52                           Total Imagens Treino:       1007      NaN        NaN      NaN
+53                        Total Imagens Validação:        323      NaN        NaN      NaN
+54                        Melhor Época (Val Loss):   Época 45      NaN        NaN      NaN
+
+
+######## D:\Jeff Junior\backup2026\Trabalhos Facul\fapemaProjeto\cnn-mamografia\planilhas\resultados_treinamento_2026-03-03_12-11-53.xlsx
+
+=== SHEET: Treinamento_03-03-2026_12-11 shape=(20, 6)
+                                           0         1             2         3              4      5
+0    HISTÓRICO DE TREINAMENTO CNN MAMOGRAFIA       NaN           NaN       NaN            NaN    NaN
+1        Dataset: 929 treino | 198 validação       NaN           NaN       NaN            NaN    NaN
+2                                   accuracy      loss  val_accuracy  val_loss  learning_rate  epoch
+3                                   accuracy      loss  val_accuracy  val_loss  learning_rate  epoch
+4                                    0.44564  1.069723      0.227273  1.100458         0.0003      1
+5                                   0.545748  0.964727      0.227273  1.115314         0.0003      2
+6                                   0.508073    0.9651      0.227273  1.173768         0.0003      3
+7                                   0.578041  0.929781      0.227273  1.288544         0.0003      4
+8                                     0.5662  0.930219      0.227273  1.534311         0.0003      5
+9                                   0.571582  0.927295      0.227273  1.877238         0.0003      6
+10                                  0.571582   0.93768      0.227273  2.025751        0.00015      7
+11                                  0.573735  0.926859      0.227273  2.170741        0.00015      8
+12                                  0.594187  0.910638      0.227273  2.301891        0.00015      9
+13                                  0.582347  0.897591      0.227273  2.333461        0.00015     10
+14                                  0.590958  0.900719      0.227273  2.513058        0.00015     11
+15                                  0.574812  0.901679      0.227273  2.504302       0.000075     12
+16                                  0.589882  0.898997      0.227273   2.35732       0.000075     13
+17                                  0.584499  0.907165      0.227273  2.248347       0.000075     14
+18                                  0.576964  0.901761      0.227273  1.996856       0.000075     15
+19                                  0.584499  0.899374      0.227273  1.846163       0.000075     16
+
+=== SHEET: Resultados_03-03-2026_12-11 shape=(55, 5)
+                                                0          1        2          3        4
+0   MATRIZ DE CONFUSÃO - CLASSIFICAÇÃO MAMOGRAFIA        NaN      NaN        NaN      NaN
+1                                             NaN        NaN      NaN        NaN      NaN
+2                                             NaN    Benigno  Maligno  Sem_Tumor      NaN
+3                                         Benigno          0       92          0      NaN
+4                                         Maligno          0       45          0      NaN
+5                                       Sem_Tumor          0       61          0      NaN
+6                                             NaN        NaN      NaN        NaN      NaN
+7                                             NaN        NaN      NaN        NaN      NaN
+8                                             NaN        NaN      NaN        NaN      NaN
+9                                             NaN        NaN      NaN        NaN      NaN
+10                       PRECISÃO/RECALL/F1-SCORE        NaN      NaN        NaN      NaN
+11                                            NaN        NaN      NaN        NaN      NaN
+12                                            NaN  precision   recall   f1-score  support
+13                                        Benigno          0        0          0       92
+14                                        Maligno      0.227        1       0.37       45
+15                                      Sem_Tumor          0        0          0       61
+16                                       accuracy      0.227    0.227      0.227    0.227
+17                                      macro avg      0.076    0.333      0.123      198
+18                                   weighted avg      0.052    0.227      0.084      198
+19                                            NaN        NaN      NaN        NaN      NaN
+20                                            NaN        NaN      NaN        NaN      NaN
+21                                            NaN        NaN      NaN        NaN      NaN
+22                                            NaN        NaN      NaN        NaN      NaN
+23                                            NaN        NaN      NaN        NaN      NaN
+24                                            NaN        NaN      NaN        NaN      NaN
+25                                            NaN        NaN      NaN        NaN      NaN
+26                                            NaN        NaN      NaN        NaN      NaN
+27                                            NaN        NaN      NaN        NaN      NaN
+28                                            NaN        NaN      NaN        NaN      NaN
+29                                            NaN        NaN      NaN        NaN      NaN
+30                                            NaN        NaN      NaN        NaN      NaN
+31                                            NaN        NaN      NaN        NaN      NaN
+32                                            NaN        NaN      NaN        NaN      NaN
+33                                            NaN        NaN      NaN        NaN      NaN
+34                                            NaN        NaN      NaN        NaN      NaN
+35                                            NaN        NaN      NaN        NaN      NaN
+36                                            NaN        NaN      NaN        NaN      NaN
+37                                            NaN  precision   recall   f1-score      NaN
+38                                        Benigno          0        0          0      NaN
+39                                        Maligno      0.227        1       0.37      NaN
+40                                      Sem_Tumor          0        0          0      NaN
+41                                            NaN        NaN      NaN        NaN      NaN
+42                                            NaN        NaN      NaN        NaN      NaN
+43                                            NaN        NaN      NaN        NaN      NaN
+44                                            NaN        NaN      NaN        NaN      NaN
+45                                            NaN        NaN      NaN        NaN      NaN
+46                                            NaN        NaN      NaN        NaN      NaN
+47                                            NaN        NaN      NaN        NaN      NaN
+48                                            NaN        NaN      NaN        NaN      NaN
+49                                            NaN        NaN      NaN        NaN      NaN
+50                                        RESUMO         NaN      NaN        NaN      NaN
+51                                            NaN        NaN      NaN        NaN      NaN
+52                          Total Imagens Treino:        929      NaN        NaN      NaN
+53                       Total Imagens Validação:        198      NaN        NaN      NaN
+54                       Melhor Época (Val Loss):    Época 1      NaN        NaN      NaN
+
+
+######## D:\Jeff Junior\backup2026\Trabalhos Facul\fapemaProjeto\cnn-mamografia\planilhas\resultados_treinamento_2026-03-03_13-53-10.xlsx
+
+=== SHEET: Treinamento_03-03-2026_13-53 shape=(20, 6)
+                                           0         1             2         3              4      5
+0    HISTÓRICO DE TREINAMENTO CNN MAMOGRAFIA       NaN           NaN       NaN            NaN    NaN
+1        Dataset: 929 treino | 198 validação       NaN           NaN       NaN            NaN    NaN
+2                                   accuracy      loss  val_accuracy  val_loss  learning_rate  epoch
+3                                   accuracy      loss  val_accuracy  val_loss  learning_rate  epoch
+4                                   0.455328  1.087919      0.474747  1.092691         0.0003      1
+5                                   0.527449  0.997719      0.464646  1.106081         0.0003      2
+6                                   0.544672  0.972661      0.464646  1.191584         0.0003      3
+7                                    0.53929  0.953391      0.323232  1.385972         0.0003      4
+8                                   0.561895  0.949685      0.227273  1.645281         0.0003      5
+9                                   0.517761  0.945433      0.227273  1.913358         0.0003      6
+10                                  0.565124  0.911357      0.227273  2.159063        0.00015      7
+11                                  0.570506  0.914887      0.227273  2.412951        0.00015      8
+12                                  0.553283  0.918716      0.227273  2.549255        0.00015      9
+13                                  0.570506  0.911273      0.227273  2.846833        0.00015     10
+14                                  0.579117  0.922098      0.227273  2.756898        0.00015     11
+15                                  0.594187  0.911881      0.227273  2.746051       0.000075     12
+16                                  0.589882   0.91632      0.227273  2.634421       0.000075     13
+17                                  0.583423  0.909188      0.227273  2.458887       0.000075     14
+18                                   0.56943   0.91665      0.227273   2.31666       0.000075     15
+19                                  0.575888  0.893206      0.227273  1.997889       0.000075     16
+
+=== SHEET: Resultados_03-03-2026_13-53 shape=(55, 5)
+                                                0          1        2          3        4
+0   MATRIZ DE CONFUSÃO - CLASSIFICAÇÃO MAMOGRAFIA        NaN      NaN        NaN      NaN
+1                                             NaN        NaN      NaN        NaN      NaN
+2                                             NaN    Benigno  Maligno  Sem_Tumor      NaN
+3                                         Benigno         88        4          0      NaN
+4                                         Maligno         41        4          0      NaN
+5                                       Sem_Tumor         58        3          0      NaN
+6                                             NaN        NaN      NaN        NaN      NaN
+7                                             NaN        NaN      NaN        NaN      NaN
+8                                             NaN        NaN      NaN        NaN      NaN
+9                                             NaN        NaN      NaN        NaN      NaN
+10                       PRECISÃO/RECALL/F1-SCORE        NaN      NaN        NaN      NaN
+11                                            NaN        NaN      NaN        NaN      NaN
+12                                            NaN  precision   recall   f1-score  support
+13                                        Benigno      0.471    0.957      0.631       92
+14                                        Maligno      0.364    0.089      0.143       45
+15                                      Sem_Tumor          0        0          0       61
+16                                       accuracy      0.465    0.465      0.465    0.465
+17                                      macro avg      0.278    0.348      0.258      198
+18                                   weighted avg      0.301    0.465      0.326      198
+19                                            NaN        NaN      NaN        NaN      NaN
+20                                            NaN        NaN      NaN        NaN      NaN
+21                                            NaN        NaN      NaN        NaN      NaN
+22                                            NaN        NaN      NaN        NaN      NaN
+23                                            NaN        NaN      NaN        NaN      NaN
+24                                            NaN        NaN      NaN        NaN      NaN
+25                                            NaN        NaN      NaN        NaN      NaN
+26                                            NaN        NaN      NaN        NaN      NaN
+27                                            NaN        NaN      NaN        NaN      NaN
+28                                            NaN        NaN      NaN        NaN      NaN
+29                                            NaN        NaN      NaN        NaN      NaN
+30                                            NaN        NaN      NaN        NaN      NaN
+31                                            NaN        NaN      NaN        NaN      NaN
+32                                            NaN        NaN      NaN        NaN      NaN
+33                                            NaN        NaN      NaN        NaN      NaN
+34                                            NaN        NaN      NaN        NaN      NaN
+35                                            NaN        NaN      NaN        NaN      NaN
+36                                            NaN        NaN      NaN        NaN      NaN
+37                                            NaN  precision   recall   f1-score      NaN
+38                                        Benigno      0.471    0.957      0.631      NaN
+39                                        Maligno      0.364    0.089      0.143      NaN
+40                                      Sem_Tumor          0        0          0      NaN
+41                                            NaN        NaN      NaN        NaN      NaN
+42                                            NaN        NaN      NaN        NaN      NaN
+43                                            NaN        NaN      NaN        NaN      NaN
+44                                            NaN        NaN      NaN        NaN      NaN
+45                                            NaN        NaN      NaN        NaN      NaN
+46                                            NaN        NaN      NaN        NaN      NaN
+47                                            NaN        NaN      NaN        NaN      NaN
+48                                            NaN        NaN      NaN        NaN      NaN
+49                                            NaN        NaN      NaN        NaN      NaN
+50                                        RESUMO         NaN      NaN        NaN      NaN
+51                                            NaN        NaN      NaN        NaN      NaN
+52                          Total Imagens Treino:        929      NaN        NaN      NaN
+53                       Total Imagens Validação:        198      NaN        NaN      NaN
+54                       Melhor Época (Val Loss):    Época 1      NaN        NaN      NaN
+
+=== SHEET: Teste_03-03-2026_13-53 shape=(6, 4)
+                                  0        1        2          3
+0  AVALIAÇÃO FINAL - CONJUNTO TESTE      NaN      NaN        NaN
+1                               NaN      NaN      NaN        NaN
+2                               NaN  Benigno  Maligno  Sem_Tumor
+3                           Benigno       91        3          0
+4                           Maligno       43        4          0
+5                         Sem_Tumor       58        4          0
+
+
+######## D:\Jeff Junior\backup2026\Trabalhos Facul\fapemaProjeto\cnn-mamografia\Datassets\DMID_PNG\Metadata.xlsx
+
+=== SHEET: Sheet1 shape=(678, 8)
+                    0                                                                      1    2                                        3    4       5       6    7
+0         1st column:                                                Image reference number.  NaN                                      NaN  NaN     NaN     NaN  NaN
+1                 NaN                                                                    NaN  NaN                                      NaN  NaN     NaN     NaN  NaN
+2        2nd column:                                                       Mammogram View :   NaN                                      NaN  NaN     NaN     NaN  NaN
+3                 NaN                                                                    NaN  NaN                                    CCRT   NaN     NaN     NaN  NaN
+4                 NaN                                                                    NaN  NaN                                    CCLT   NaN     NaN     NaN  NaN
+5                 NaN                                                                    NaN  NaN                                   MLORT   NaN     NaN     NaN  NaN
+6                 NaN                                                                    NaN  NaN                                    MLOLT  NaN     NaN     NaN  NaN
+7                 NaN                                                                    NaN  NaN                                      NaN  NaN     NaN     NaN  NaN
+8        3rd column:                                         Character ofBackground tissue:   NaN                                      NaN  NaN     NaN     NaN  NaN
+9                 NaN                                                                    NaN  NaN                                F -Fatty   NaN     NaN     NaN  NaN
+10                NaN                                                                    NaN  NaN                       G -Fatty-glandular  NaN     NaN     NaN  NaN
+11                NaN                                                                    NaN  NaN                       D -Dense-glandular  NaN     NaN     NaN  NaN
+12                NaN                                                                    NaN  NaN                                      NaN  NaN     NaN     NaN  NaN
+13       4th column:                                            Type of abnormality present:  NaN                                      NaN  NaN     NaN     NaN  NaN
+14                NaN                                                                    NaN  NaN                      CALC -CALCification  NaN     NaN     NaN  NaN
+15                NaN                                                                    NaN  NaN  CIRC - Well-defined/circumscribedMasses  NaN     NaN     NaN  NaN
+16                NaN                                                                    NaN  NaN                   SPIC -SPICulatedMasses  NaN     NaN     NaN  NaN
+17                NaN                                                                    NaN  NaN          MISC - Other, ill-definedMasses  NaN     NaN     NaN  NaN
+18                NaN                                                                    NaN  NaN            ARCH -ARCHitecturalDistortion  NaN     NaN     NaN  NaN
+19                NaN                                                                    NaN  NaN                          ASYM -Asymmetry  NaN     NaN     NaN  NaN
+20                NaN                                                                    NaN  NaN                             NORM -Normal  NaN     NaN     NaN  NaN
+21                NaN                                                                    NaN  NaN                                      NaN  NaN     NaN     NaN  NaN
+22       5th column:                                                   Class of abnormality:  NaN                                      NaN  NaN     NaN     NaN  NaN
+23                NaN                                                                    NaN  NaN                                B -Benign  NaN     NaN     NaN  NaN
+24                NaN                                                                    NaN  NaN                             M -Malignant  NaN     NaN     NaN  NaN
+25                NaN                                                                    NaN  NaN                          N -  NoDefined   NaN     NaN     NaN  NaN
+26                                                                                       NaN  NaN                                      NaN  NaN     NaN     NaN  NaN
+27  6th,7th columns:                         X,Y image-coordinates of centre of abnormality.  NaN                                      NaN  NaN     NaN     NaN  NaN
+28                NaN                                                                    NaN  NaN                                      NaN  NaN     NaN     NaN  NaN
+29        8th column:   Approximate radius (in pixels) of a circle enclosing the abnormality  NaN                                      NaN  NaN     NaN     NaN  NaN
+30                NaN                                                                    NaN  NaN                                      NaN  NaN     NaN     NaN  NaN
+31            IMG001                                                                  MLOLT     G                                MISC+CALC    M  1567.0  3644.0  295
+32            IMG001                                                                  MLOLT     G                                     CIRC    B  1461.0  3102.0   85
+33            IMG002                                                                  MLORT     G                                     NORM  NaN     NaN     NaN  NaN
+34            IMG003                                                                   CCLT     F                                     NORM  NaN     NaN     NaN  NaN
+35            IMG004                                                                   CCRT     F                                     NORM  NaN     NaN     NaN  NaN
+36            IMG005                                                                   MLOLT    F                                     NORM  NaN     NaN     NaN  NaN
+37            IMG006                                                                  MLORT     F                                     NORM  NaN     NaN     NaN  NaN
+38            IMG007                                                                    CCLT    G                                     NORM  NaN     NaN     NaN  NaN
+39             IMG008                                                                   CCRT    G                                     CIRC    B  3211.0  3904.0  216
+40            IMG009                                                                   MLOLT    G                                     NORM  NaN     NaN     NaN  NaN
+41             IMG010                                                                  MLORT    G                                     CIRC    B  3747.0  4647.0  215
+42             IMG011                                                                  MLORT    G                                     CIRC    B  3222.0  2557.0  172
+43             IMG011                                                                  MLORT    G                                     CIRC    B  3242.0  3802.0  258
+44             IMG012                                                                   CCRT    G                                     CIRC    B  3356.0  3002.0  306
+45             IMG012                                                                   CCRT    G                                     CIRC    B  3936.0  2272.0  157
+46            IMG013                                                                   MLOLT    G                                     NORM  NaN     NaN     NaN  NaN
+47            IMG014                                                                   MLORT    G                                     SPIC    M  3377.0  2569.0  287
+48            IMG015                                                                    CCRT    G                                     SPIC    M  4196.0  2564.0  312
+49            IMG016                                                                    CCLT    G                                     NORM  NaN     NaN     NaN  NaN
+50            IMG017                                                                   MLOLT    G                                     NORM  NaN     NaN     NaN  NaN
+51             IMG018                                                                   CCLT    G                                     CIRC    N  1087.0  2586.0  728
+52             IMG019                                                                   CCLT    G                                     MISC    N  1782.0  2950.0  198
+53             IMG020                                                                  MLOLT    G                                     CIRC    N  1169.0  3444.0  664
+54             IMG021                                                                  MLOLT    G                                     CIRC    B  1797.0  3348.0  199
+55             IMG022                                                                   CCLT    G                                     MISC    M  1285.0  2529.0  437
+56             IMG023                                                                  MLOLT    G                                     MISC    M  1370.0  3244.0  412
+57             IMG024                                                                   CCRT    G                                SPIC+ARCH    M  4419.0  2624.0  136
+58             IMG024                                                                   CCRT    G                                     CALC    B  4516.0  1918.0  447
+59             IMG025                                                                  MLORT   G                                 SPIC+ARCH    M  4308.0  2799.0  118
+60             IMG025                                                                  MLORT   G                                      CALC    B  4434.0  2461.0  360
+61             IMG026                                                                   CCRT    G                                     CIRC    B  3850.0  4049.0  283
+62             IMG027                                                                  MLORT    G                                     CIRC    B  4242.0  4789.0  315
+63             IMG028                                                                  MLORT    F                                     CALC    N  2037.0  3595.0  555
+64             IMG028                                                                  MLORT    F                                     CALC    N  2940.0  4487.0  226
+65             IMG029                                                                   CCRT    F                                     CALC    B  2856.0  1512.0  378
+66             IMG029                                                                   CCRT    F                                     CALC    B  2811.0  2035.0   90
+67             IMG029                                                                   CCRT    F                                     CALC    B  2557.0  3861.0  242
+68             IMG030                                                                   CCLT    G                                     MISC    M   448.0  2320.0  572
+69             IMG030                                                                   CCLT    G                                     MISC    M  1234.0  2907.0  575
+70            IMG031                                                                   CCRT     G                                     CIRC   B   3917.0  3712.0  226
+71            IMG032                                                                  MLORT     G                                     CIRC   B   3930.0  3796.0  199
+72            IMG033                                                                  MLORT    G                                CIRC+SPIC     M  4102.0  3276.0  255
+73            IMG034                                                                   CCRT     G                               CIRC+SPIC     M  3855.0  2791.0  301
+74            IMG035                                                                   CCRT     G                                     NORM  NaN     NaN     NaN  NaN
+75            IMG036                                                                  MLORT     G                                     NORM  NaN     NaN     NaN  NaN
+76            IMG037                                                                  MLOLT     G                                     MISC   N   2138.0  3234.0  371
+77            IMG038                                                                   CCLT     G                                     MISC   N   1518.0  2799.0  327
+78            IMG039                                                                   CCLT     G                                     CIRC   B    516.0  2946.0  135
+79            IMG040                                                                  MLOLT     G                                     MISC   N   1192.0  3340.0  257

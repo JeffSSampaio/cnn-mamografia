@@ -1,0 +1,111 @@
+ZIP: D:\Jeff Junior\backup2026\Trabalhos Facul\fapemaProjeto\cnn-mamografia.zip
+Total entradas: 53436
+
+== Contagem por diretÃ³rio (atÃ© 4 nÃ­veis) ==
+     8  cnn-mamografia
+     1  cnn-mamografia/Datassets
+     2  cnn-mamografia/Datassets/DMID_PNG
+  1053  cnn-mamografia/Datassets/DMID_PNG/1024
+  1053  cnn-mamografia/Datassets/DMID_PNG/512
+   511  cnn-mamografia/Datassets/DMID_PNG/Reports
+     1  cnn-mamografia/Datassets/KAU
+  1866  cnn-mamografia/Datassets/KAU/birads1
+   389  cnn-mamografia/Datassets/KAU/birads3
+   103  cnn-mamografia/Datassets/KAU/birads4
+    25  cnn-mamografia/Datassets/KAU/birads5
+   323  cnn-mamografia/Datassets/MIAS
+     2  cnn-mamografia/__pycache__
+     1  cnn-mamografia/dataset_bruto
+   618  cnn-mamografia/dataset_bruto/Benigno
+   307  cnn-mamografia/dataset_bruto/Maligno
+   408  cnn-mamografia/dataset_bruto/Sem_Tumor
+     1  cnn-mamografia/datasseBalanceado
+     1  cnn-mamografia/datasseBalanceado/teste
+    95  cnn-mamografia/datasseBalanceado/teste/Benigno
+    48  cnn-mamografia/datasseBalanceado/teste/Maligno
+    63  cnn-mamografia/datasseBalanceado/teste/Sem_Tumor
+     1  cnn-mamografia/datasseBalanceado/treino
+   432  cnn-mamografia/datasseBalanceado/treino/Benigno
+   215  cnn-mamografia/datasseBalanceado/treino/Maligno
+   285  cnn-mamografia/datasseBalanceado/treino/Sem_Tumor
+     1  cnn-mamografia/datasseBalanceado/validacao
+    93  cnn-mamografia/datasseBalanceado/validacao/Benigno
+    46  cnn-mamografia/datasseBalanceado/validacao/Maligno
+    62  cnn-mamografia/datasseBalanceado/validacao/Sem_Tumor
+     1  cnn-mamografia/datassetModelo
+     1  cnn-mamografia/datassetModelo/treino
+   554  cnn-mamografia/datassetModelo/treino/Benigno
+   255  cnn-mamografia/datassetModelo/treino/Maligno
+   201  cnn-mamografia/datassetModelo/treino/Sem_Tumor
+     1  cnn-mamografia/datassetModelo/validacao
+    65  cnn-mamografia/datassetModelo/validacao/Benigno
+    53  cnn-mamografia/datassetModelo/validacao/Maligno
+   208  cnn-mamografia/datassetModelo/validacao/Sem_Tumor
+     3  cnn-mamografia/modelocnn
+     7  cnn-mamografia/planilhas
+
+== Arquivos nÃ£o-imagem (exceto venv) ==
+           0  (2026, 3, 3, 12, 46, 0)  cnn-mamografia/
+         271  (2026, 3, 3, 9, 57, 18)  cnn-mamografia/.gitignore
+       26721  (2026, 3, 25, 10, 22, 44)  cnn-mamografia/criar_datasset.py
+           0  (2026, 3, 3, 12, 45, 54)  cnn-mamografia/dataset_bruto/
+           0  (2026, 3, 3, 12, 45, 56)  cnn-mamografia/dataset_bruto/Benigno/
+           0  (2026, 3, 3, 12, 45, 56)  cnn-mamografia/dataset_bruto/Maligno/
+           0  (2026, 3, 3, 12, 46, 0)  cnn-mamografia/dataset_bruto/Sem_Tumor/
+           0  (2026, 3, 3, 12, 46, 0)  cnn-mamografia/datasseBalanceado/
+           0  (2026, 3, 3, 12, 46, 16)  cnn-mamografia/datasseBalanceado/teste/
+           0  (2026, 3, 3, 12, 46, 8)  cnn-mamografia/datasseBalanceado/teste/Benigno/
+           0  (2026, 3, 3, 12, 46, 12)  cnn-mamografia/datasseBalanceado/teste/Maligno/
+           0  (2026, 3, 3, 12, 46, 16)  cnn-mamografia/datasseBalanceado/teste/Sem_Tumor/
+           0  (2026, 3, 3, 12, 46, 12)  cnn-mamografia/datasseBalanceado/treino/
+           0  (2026, 3, 3, 12, 46, 6)  cnn-mamografia/datasseBalanceado/treino/Benigno/
+           0  (2026, 3, 3, 12, 46, 10)  cnn-mamografia/datasseBalanceado/treino/Maligno/
+           0  (2026, 3, 3, 12, 46, 16)  cnn-mamografia/datasseBalanceado/treino/Sem_Tumor/
+           0  (2026, 3, 3, 12, 46, 16)  cnn-mamografia/datasseBalanceado/validacao/
+           0  (2026, 3, 3, 12, 46, 6)  cnn-mamografia/datasseBalanceado/validacao/Benigno/
+           0  (2026, 3, 3, 12, 46, 10)  cnn-mamografia/datasseBalanceado/validacao/Maligno/
+           0  (2026, 3, 3, 12, 46, 16)  cnn-mamografia/datasseBalanceado/validacao/Sem_Tumor/
+           0  (2026, 3, 3, 12, 45, 40)  cnn-mamografia/datassetModelo/
+           0  (2026, 3, 3, 12, 45, 26)  cnn-mamografia/datassetModelo/treino/
+           0  (2026, 3, 3, 12, 45, 38)  cnn-mamografia/datassetModelo/treino/Benigno/
+           0  (2026, 3, 3, 12, 45, 40)  cnn-mamografia/datassetModelo/treino/Maligno/
+           0  (2026, 3, 3, 12, 45, 32)  cnn-mamografia/datassetModelo/treino/Sem_Tumor/
+           0  (2026, 3, 3, 12, 45, 40)  cnn-mamografia/datassetModelo/validacao/
+           0  (2026, 3, 3, 12, 45, 46)  cnn-mamografia/datassetModelo/validacao/Benigno/
+           0  (2026, 3, 3, 12, 45, 44)  cnn-mamografia/datassetModelo/validacao/Maligno/
+           0  (2026, 3, 3, 12, 45, 46)  cnn-mamografia/datassetModelo/validacao/Sem_Tumor/
+           0  (2026, 3, 3, 10, 0, 6)  cnn-mamografia/Datassets/
+           0  (2026, 2, 27, 10, 56, 56)  cnn-mamografia/Datassets/DMID_PNG/
+           0  (2026, 2, 27, 10, 56, 32)  cnn-mamografia/Datassets/DMID_PNG/1024/
+           0  (2026, 2, 27, 10, 56, 32)  cnn-mamografia/Datassets/DMID_PNG/1024/Masks/
+           0  (2026, 2, 27, 10, 56, 32)  cnn-mamografia/Datassets/DMID_PNG/1024/PLA/
+           0  (2026, 2, 27, 10, 56, 34)  cnn-mamografia/Datassets/DMID_PNG/1024/TIFF/
+           0  (2026, 2, 27, 10, 56, 36)  cnn-mamografia/Datassets/DMID_PNG/512/
+           0  (2026, 2, 27, 10, 56, 36)  cnn-mamografia/Datassets/DMID_PNG/512/Mask/
+           0  (2026, 2, 27, 10, 56, 36)  cnn-mamografia/Datassets/DMID_PNG/512/PLA_PNG/
+           0  (2026, 2, 27, 10, 56, 40)  cnn-mamografia/Datassets/DMID_PNG/512/TIFF/
+       40570  (2026, 2, 27, 10, 56, 40)  cnn-mamografia/Datassets/DMID_PNG/Metadata.xlsx
+           0  (2026, 2, 27, 10, 56, 40)  cnn-mamografia/Datassets/DMID_PNG/Reports/
+           0  (2026, 2, 27, 10, 11, 46)  cnn-mamografia/Datassets/KAU/
+           0  (2026, 2, 27, 10, 5, 44)  cnn-mamografia/Datassets/KAU/birads1/
+           0  (2026, 2, 27, 10, 5, 44)  cnn-mamografia/Datassets/KAU/birads3/
+           0  (2026, 2, 27, 10, 5, 48)  cnn-mamografia/Datassets/KAU/birads3/king_birads3/
+           0  (2026, 2, 27, 10, 5, 48)  cnn-mamografia/Datassets/KAU/birads4/
+           0  (2026, 2, 27, 10, 5, 48)  cnn-mamografia/Datassets/KAU/birads5/
+           0  (2026, 2, 26, 21, 51, 18)  cnn-mamografia/Datassets/MIAS/
+        3507  (2026, 2, 6, 21, 43, 10)  cnn-mamografia/interface.py
+       15968  (2026, 3, 5, 14, 18, 32)  cnn-mamografia/modelo.py
+           0  (2026, 3, 3, 13, 3, 22)  cnn-mamografia/modelocnn/
+      244332  (2026, 3, 3, 1, 37, 32)  cnn-mamografia/modelocnn/Modelo.keras
+      969179  (2026, 3, 3, 13, 53, 10)  cnn-mamografia/modelocnn/ModeloCnn.keras
+           0  (2026, 3, 10, 14, 16, 56)  cnn-mamografia/planilhas/
+       70786  (2025, 9, 3, 19, 13, 56)  cnn-mamografia/planilhas/dadosDMID.xlsx
+        7768  (2024, 11, 4, 20, 11, 32)  cnn-mamografia/planilhas/mias_info.csv
+       11358  (2026, 3, 3, 0, 50, 22)  cnn-mamografia/planilhas/resultados_treinamento_2026-03-03_00-50-23.xlsx
+       16037  (2026, 3, 3, 1, 37, 30)  cnn-mamografia/planilhas/resultados_treinamento_2026-03-03_01-37-31.xlsx
+       12570  (2026, 3, 3, 12, 11, 54)  cnn-mamografia/planilhas/resultados_treinamento_2026-03-03_12-11-53.xlsx
+       13478  (2026, 3, 3, 13, 53, 10)  cnn-mamografia/planilhas/resultados_treinamento_2026-03-03_13-53-10.xlsx
+        3643  (2026, 2, 27, 16, 15, 56)  cnn-mamografia/README.md
+        3704  (2026, 3, 2, 15, 14, 22)  cnn-mamografia/teste.py
+           0  (2026, 3, 3, 13, 3, 54)  cnn-mamografia/__pycache__/
+       14428  (2026, 3, 3, 13, 3, 54)  cnn-mamografia/__pycache__/criar_datasset.cpython-310.pyc

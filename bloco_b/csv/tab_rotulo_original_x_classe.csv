@@ -1,0 +1,14 @@
+rotulo_original,Benigno,Maligno,Sem_Tumor,All
+BI-RADS 3,387,0,0,387
+BI-RADS 4,0,102,0,102
+BI-RADS 5,0,22,0,22
+Class of abnormality=B,145,0,0,145
+Class of abnormality=B+M,20,20,0,40
+Class of abnormality=B+N,1,0,0,1
+Class of abnormality=M,0,110,0,110
+Class of abnormality=NaN(vazio),0,0,200,200
+SEVERITY=B,63,0,0,63
+SEVERITY=B+M,1,1,0,2
+SEVERITY=M,0,51,0,51
+SEVERITY=NaN(vazio),0,0,207,207
+All,617,306,407,1330

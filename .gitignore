@@ -1,23 +1,52 @@
-
+# Ambientes virtuais e variáveis locais
 **/venv/
-
+bloco_b/venv_bb/
 .env/
-__pycache__/
-
-# IGNORAR
-
 **/maquinavirtual/
 
-DMID_PNG/
+# Cache Python
+__pycache__/
+*.py[cod]
 
-datassetModelo/
-datassetModelo/treino
-datassetModelo/validacao
-modelocnn/
+# Conjuntos de imagens (brutos e derivados - não versionar)
+Datassets/
 Datassets/DMID_PNG/
 Datassets/MIAS/
 Datassets/Kau-bcmd/
-Datassets
+DMID_PNG/
 dataset_bruto/
 datasseBalanceado/
+datassetModelo/
 
+# Pesos binários de modelos e backups pesados
+modelocnn/
+bloco_b/modelos_copia/
+bloco_b/zip_extraidos/
+*.keras
+*.h5
+*.zip
+
+# Arquivos temporários do Office, manuscritos locais e artefatos auxiliares de revisão
+~$*.xlsx
+~$*.docx
+*.docx
+PROPOSTA_extensao.md
+RELATORIO_revisao*.md
+PENDENCIAS_para_o_autor.md
+LOG_rodada2.md
+bloco_b/saidas/00_git_status_*.txt
+bloco_b/saidas/65_*
+bloco_b/saidas/66_*
+.agents/
+graphify-out/
+
+# Artefatos locais das rodadas 2 e 3
+*.bak_rodada3
+bloco_b/saidas/72_*
+bloco_b/saidas/75_*
+bloco_b/saidas/8*
+bloco_b/saidas/9*
+bloco_b/saidas/figuras_brancas/
+bloco_b/scripts/66_*
+bloco_b/scripts/8*
+bloco_b/scripts/9*

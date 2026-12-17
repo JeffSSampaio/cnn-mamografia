@@ -1,0 +1,16 @@
+imagens: (30, 224, 224, 1) por classe: [10, 10, 10] | min/max 0.0 1.0
+  [lr=0.0003] epoca 1/100 t=28.6s acc=0.4000 loss=1.1746
+  [lr=0.0003] epoca 20/100 t=118.6s acc=0.6000 loss=0.8342
+  [lr=0.0003] epoca 40/100 t=232.9s acc=0.6667 loss=0.7832
+  [lr=0.0003] epoca 60/100 t=372.0s acc=0.8000 loss=0.5775
+  [lr=0.0003] epoca 80/100 t=489.6s acc=0.7667 loss=0.5334
+  [lr=0.0003] epoca 100/100 t=588.0s acc=0.7667 loss=0.5332
+{"lr": 0.0003, "epocas": 100, "acc_treino_final_fit": 0.7666666507720947, "loss_final_fit": 0.5332196354866028, "acc_treino_max_fit": 0.8999999761581421, "acc_treino_evaluate_modo_inferencia": 0.3333333432674408, "loss_evaluate": 2.0120632648468018, "previsoes_inferencia": [30, 0, 0], "tempo_s": 588.1, "acc_por_epoca": {"1": 0.4, "10": 0.5333, "25": 0.6667, "50": 0.7333, "75": 0.7, "100": 0.7667}}
+  [lr=0.0001] epoca 1/100 t=9.3s acc=0.4000 loss=1.1746
+  [lr=0.0001] epoca 20/100 t=100.0s acc=0.4000 loss=0.9460
+  [lr=0.0001] epoca 40/100 t=194.3s acc=0.5333 loss=0.9322
+  [lr=0.0001] epoca 60/100 t=290.0s acc=0.7000 loss=0.7163
+  [lr=0.0001] epoca 80/100 t=384.4s acc=0.7333 loss=0.7468
+  [lr=0.0001] epoca 100/100 t=477.4s acc=0.5333 loss=0.7667
+{"lr": 0.0001, "epocas": 100, "acc_treino_final_fit": 0.5333333611488342, "loss_final_fit": 0.7667099833488464, "acc_treino_max_fit": 0.800000011920929, "acc_treino_evaluate_modo_inferencia": 0.3333333432674408, "loss_evaluate": 1.3774341344833374, "previsoes_inferencia": [30, 0, 0], "tempo_s": 477.4, "acc_por_epoca": {"1": 0.4, "10": 0.4, "25": 0.6667, "50": 0.6667, "75": 0.6333, "100": 0.5333}}
+FIM

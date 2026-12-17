@@ -1,0 +1,182 @@
+{
+  "validacao": {
+    "conjunto": "validacao",
+    "n": 198,
+    "acertos": 94,
+    "loss_evaluate": 1.0926905870437622,
+    "acuracia": 0.47474747474747475,
+    "acuracia_majoritario": 0.46464646464646464,
+    "contagem_majoritario": 92,
+    "acuracia_balanceada": 0.35193236714975845,
+    "f1_macro": 0.25315753541559993,
+    "kappa": 0.04245524296675196,
+    "max_abs_diff_predict_vs_trainingFalse": 0.0,
+    "distribuicao_real": {
+      "Benigno": 92,
+      "Maligno": 45,
+      "Sem_Tumor": 61
+    },
+    "distribuicao_prevista": {
+      "Benigno": 187,
+      "Maligno": 11,
+      "Sem_Tumor": 0
+    },
+    "matriz_confusao": [
+      [
+        91,
+        1,
+        0
+      ],
+      [
+        42,
+        3,
+        0
+      ],
+      [
+        54,
+        7,
+        0
+      ]
+    ],
+    "por_classe": {
+      "Benigno": {
+        "precisao": 0.48663101604278075,
+        "revocacao": 0.9891304347826086,
+        "f1": 0.6523297491039427,
+        "suporte": 92
+      },
+      "Maligno": {
+        "precisao": 0.2727272727272727,
+        "revocacao": 0.06666666666666667,
+        "f1": 0.10714285714285714,
+        "suporte": 45
+      },
+      "Sem_Tumor": {
+        "precisao": 0.0,
+        "revocacao": 0.0,
+        "f1": 0.0,
+        "suporte": 61
+      }
+    }
+  },
+  "teste": {
+    "conjunto": "teste",
+    "n": 203,
+    "acertos": 95,
+    "loss_evaluate": 1.0930134057998657,
+    "acuracia": 0.46798029556650245,
+    "acuracia_majoritario": 0.4630541871921182,
+    "contagem_majoritario": 94,
+    "acuracia_balanceada": 0.351063829787234,
+    "f1_macro": 0.258098223615465,
+    "kappa": 0.031796502384737746,
+    "max_abs_diff_predict_vs_trainingFalse": 0.0,
+    "distribuicao_real": {
+      "Benigno": 94,
+      "Maligno": 47,
+      "Sem_Tumor": 62
+    },
+    "distribuicao_prevista": {
+      "Benigno": 192,
+      "Maligno": 11,
+      "Sem_Tumor": 0
+    },
+    "matriz_confusao": [
+      [
+        91,
+        3,
+        0
+      ],
+      [
+        43,
+        4,
+        0
+      ],
+      [
+        58,
+        4,
+        0
+      ]
+    ],
+    "por_classe": {
+      "Benigno": {
+        "precisao": 0.4739583333333333,
+        "revocacao": 0.9680851063829787,
+        "f1": 0.6363636363636364,
+        "suporte": 94
+      },
+      "Maligno": {
+        "precisao": 0.36363636363636365,
+        "revocacao": 0.0851063829787234,
+        "f1": 0.13793103448275862,
+        "suporte": 47
+      },
+      "Sem_Tumor": {
+        "precisao": 0.0,
+        "revocacao": 0.0,
+        "f1": 0.0,
+        "suporte": 62
+      }
+    }
+  },
+  "treino_inferencia": {
+    "conjunto": "treino_inferencia",
+    "n": 929,
+    "acertos": 428,
+    "loss_evaluate": 1.0929291248321533,
+    "acuracia": 0.4607104413347686,
+    "acuracia_majoritario": 0.4639397201291712,
+    "contagem_majoritario": 431,
+    "acuracia_balanceada": 0.3404239940441341,
+    "f1_macro": 0.2423085662349466,
+    "kappa": 0.019724343610070805,
+    "max_abs_diff_predict_vs_trainingFalse": 0.0,
+    "distribuicao_real": {
+      "Benigno": 431,
+      "Maligno": 214,
+      "Sem_Tumor": 284
+    },
+    "distribuicao_prevista": {
+      "Benigno": 873,
+      "Maligno": 56,
+      "Sem_Tumor": 0
+    },
+    "matriz_confusao": [
+      [
+        416,
+        15,
+        0
+      ],
+      [
+        202,
+        12,
+        0
+      ],
+      [
+        255,
+        29,
+        0
+      ]
+    ],
+    "por_classe": {
+      "Benigno": {
+        "precisao": 0.4765177548682703,
+        "revocacao": 0.9651972157772621,
+        "f1": 0.6380368098159509,
+        "suporte": 431
+      },
+      "Maligno": {
+        "precisao": 0.21428571428571427,
+        "revocacao": 0.056074766355140186,
+        "f1": 0.08888888888888889,
+        "suporte": 214
+      },
+      "Sem_Tumor": {
+        "precisao": 0.0,
+        "revocacao": 0.0,
+        "f1": 0.0,
+        "suporte": 284
+      }
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "seed": 42,
+  "epocas_executadas": 20,
+  "melhor_epoca_restaurada": 5,
+  "best_val_accuracy": 0.469696968793869,
+  "tempo_total_fit_s": 3232.6,
+  "tempo_medio_epoca_s": 154.5,
+  "validacao": {
+    "acuracia": 0.4696969696969697,
+    "acuracia_balanceada": 0.3785829307568438,
+    "f1_macro": 0.30465587044534415,
+    "kappa": 0.09644052327350161,
+    "matriz": [
+      [
+        82,
+        10,
+        0
+      ],
+      [
+        34,
+        11,
+        0
+      ],
+      [
+        39,
+        22,
+        0
+      ]
+    ],
+    "previsoes": [
+      155,
+      43,
+      0
+    ]
+  },
+  "teste": {
+    "acuracia": 0.46798029556650245,
+    "acuracia_balanceada": 0.3829787234042554,
+    "f1_macro": 0.3107729162263087,
+    "kappa": 0.10084895213878531,
+    "matriz": [
+      [
+        82,
+        12,
+        0
+      ],
+      [
+        34,
+        13,
+        0
+      ],
+      [
+        39,
+        23,
+        0
+      ]
+    ],
+    "previsoes": [
+      155,
+      48,
+      0
+    ]
+  }
+}

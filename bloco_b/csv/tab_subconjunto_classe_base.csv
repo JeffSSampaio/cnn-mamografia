@@ -1,0 +1,11 @@
+subconjunto,classe,DESCONHECIDO,DMID,KAU,MIAS,Total
+teste,Benigno,0,16,64,14,94
+teste,Maligno,0,22,17,8,47
+teste,Sem_Tumor,0,29,0,33,62
+treino,Benigno,2,120,266,43,431
+treino,Maligno,0,95,82,37,214
+treino,Sem_Tumor,0,144,0,140,284
+validacao,Benigno,0,30,55,7,92
+validacao,Maligno,0,13,25,7,45
+validacao,Sem_Tumor,0,27,0,34,61
+Total,,2,496,509,323,1330

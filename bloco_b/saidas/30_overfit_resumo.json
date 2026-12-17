@@ -1,0 +1,48 @@
+[
+  {
+    "lr": 0.0003,
+    "epocas": 100,
+    "acc_treino_final_fit": 0.7666666507720947,
+    "loss_final_fit": 0.5332196354866028,
+    "acc_treino_max_fit": 0.8999999761581421,
+    "acc_treino_evaluate_modo_inferencia": 0.3333333432674408,
+    "loss_evaluate": 2.0120632648468018,
+    "previsoes_inferencia": [
+      30,
+      0,
+      0
+    ],
+    "tempo_s": 588.1,
+    "acc_por_epoca": {
+      "1": 0.4,
+      "10": 0.5333,
+      "25": 0.6667,
+      "50": 0.7333,
+      "75": 0.7,
+      "100": 0.7667
+    }
+  },
+  {
+    "lr": 0.0001,
+    "epocas": 100,
+    "acc_treino_final_fit": 0.5333333611488342,
+    "loss_final_fit": 0.7667099833488464,
+    "acc_treino_max_fit": 0.800000011920929,
+    "acc_treino_evaluate_modo_inferencia": 0.3333333432674408,
+    "loss_evaluate": 1.3774341344833374,
+    "previsoes_inferencia": [
+      30,
+      0,
+      0
+    ],
+    "tempo_s": 477.4,
+    "acc_por_epoca": {
+      "1": 0.4,
+      "10": 0.4,
+      "25": 0.6667,
+      "50": 0.6667,
+      "75": 0.6333,
+      "100": 0.5333
+    }
+  }
+]

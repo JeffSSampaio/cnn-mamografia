@@ -1,0 +1,308 @@
+Carregado D:\Jeff Junior\backup2026\Trabalhos Facul\fapemaProjeto\cnn-mamografia\bloco_b\csv\originais_hash.csv (3211 registros) sem recalcular MD5/SHA256.
+=== ORIGINAIS (Datassets/) ===
+base  pasta_original      
+DMID  DMID_PNG/1024/TIFF       511
+KAU   birads1                 1865
+      birads3/king_birads3     387
+      birads4                  102
+      birads5                   24
+MIAS  MIAS                     322
+
+Arquivos não-PNG na pasta MIAS: []
+Arquivos não-PNG na pasta DMID TIFF: []
+
+Duplicatas exatas (MD5) DENTRO das bases originais: 3 grupos
+   270e837f3e2c370fc4e2068d0e8179a8 ['KAU:birads3/king_birads3/2017_BC011081_ CC_R.png', 'KAU:birads3/king_birads3/2017_BC011081_ CC_R_1.png']
+   6654bb69d25ff72a868aa9afd297f7d5 ['KAU:birads3/king_birads3/2019_BC0025182_ MLO_R.png', 'KAU:birads3/king_birads3/2019_BC0025182_ MLO_R_1.png']
+   f0c945190468bbf74da695d315729e00 ['DMID:DMID_PNG/1024/TIFF/IMG279 - Copy.png', 'DMID:DMID_PNG/1024/TIFF/IMG279.png']
+
+=== DMID: planilhas/dadosDMID.xlsx, aba Tabela ===
+Colunas: ['Image', 'MamogramView', 'Tissue Type', 'Type of abnormality ', 'Class of abnormality', 'Cood X', 'Coord Y', 'Rad', 'Image_s', 'cls']
+Linhas: 647 | imagens únicas: 510
+       cls  linhas  imagens_unicas          mapeado_para
+         B     253             166               Benigno
+         M     158             130               Maligno
+         N      36              35 DESCARTADO (continue)
+NaN(vazio)     200             200             Sem_Tumor
+
+Combinações de rótulos por imagem DMID (imagens únicas):
+cls
+NaN(vazio)    200
+B             145
+M             110
+N              34
+B+M            20
+B+N             1
+Imagens DMID que viram >=1 arquivo: 476 | que viram 2 arquivos (classes distintas): 20 | total de arquivos esperados: 496
+Imagens DMID descartadas (só rótulo N ou outro): ['IMG018', 'IMG019', 'IMG020', 'IMG028', 'IMG037', 'IMG038', 'IMG040', 'IMG055', 'IMG056', 'IMG057', 'IMG058', 'IMG080', 'IMG082', 'IMG083', 'IMG084', 'IMG085', 'IMG087', 'IMG088', 'IMG105', 'IMG106', 'IMG126', 'IMG127', 'IMG129', 'IMG133', 'IMG135', 'IMG195', 'IMG257', 'IMG273', 'IMG281', 'IMG282', 'IMG300', 'IMG301', 'IMG303', 'IMG447']
+PNG em TIFF/ sem linha na planilha: ['IMG279 - Copy']
+Linhas da planilha sem PNG em TIFF/: []
+Valores originais da coluna "Type of abnormality"/outras se existirem:
+   MamogramView {'MLOLT': np.int64(172), 'CCLT': np.int64(164), 'MLORT': np.int64(160), 'CCRT': np.int64(148), 'CCLRT': np.int64(3)}
+   Tissue Type {'G': np.int64(548), 'F': np.int64(78), 'D': np.int64(19), '-': np.int64(2)}
+   Type of abnormality  {'NORM': np.int64(200), 'CIRC': np.int64(178), 'CALC': np.int64(80), 'MISC': np.int64(76), 'SPIC': np.int64(43), 'CIRC+CALC': np.int64(16), 'SPIC+CALC': np.int64(8), 'MISC+CALC': np.int64(7), 'ASYM': np.int64(6), 'MISC + CALC': np.int64(6), 'ARCH+CALC': np.int64(6), 'SPIC+ARCH': np.int64(5), 'ARCH': np.int64(4), 'CIRC + CALC': np.int64(3), 'CALC+MISC': np.int64(3), 'CIRC+SPIC': np.int64(2), 'CALC+CIRC': np.int64(1), 'ARCH+CLAC': np.int64(1), 'ARCH + CALC': np.int64(1), 'MISC + SPIC': np.int64(1)}
+   Class of abnormality {'B': np.int64(253), 'NaN': np.int64(200), 'M': np.int64(158), 'N': np.int64(36)}
+   cls {'B': np.int64(253), 'NaN(vazio)': np.int64(200), 'M': np.int64(158), 'N': np.int64(36)}
+
+=== MIAS: planilhas/mias_info.csv ===
+Linhas: 330 | REFNUM únicos: 322
+       sev  linhas  imagens_unicas mapeado_para
+         B      69              64      Benigno
+         M      54              52      Maligno
+NaN(vazio)     207             207    Sem_Tumor
+CLASS x SEVERITY (linhas):
+sev     B   M  NaN(vazio)
+CLASS                    
+ARCH    9  10           0
+ASYM    6   9           0
+CALC   15  15           0
+CIRC   21   4           0
+MISC    7   8           0
+NORM    0   0         207
+SPIC   11   8           0
+Combinações por imagem MIAS:
+sev
+NaN(vazio)    207
+B              63
+M              51
+B+M             1
+Imagens MIAS com rótulos B e M simultâneos: ['MDB144']
+PNG MIAS sem linha no CSV: [] | linhas CSV sem PNG: []
+
+=== KAU: rótulo = nome da pasta (BI-RADS) ===
+pasta_original
+birads1                 1865
+birads3/king_birads3     387
+birads4                  102
+birads5                   24
+Pacientes únicos por pasta:
+pasta_original
+birads1                 481
+birads3/king_birads3     99
+birads4                  33
+birads5                   9
+Arquivos KAU nas pastas usadas pelo pipeline final (birads3/king_birads3, birads4, birads5): 513
+Nomes de arquivo repetidos entre essas pastas (colisão -> "if not os.path.exists(destino)" pula a cópia):
+    '2018_BC0022482_ CC_R.png' ['birads4', 'birads5']
+    '2018_BC0022482_ MLO_R.png' ['birads4', 'birads5']
+Nomes únicos: 511
+
+
+=== TAREFA 4: datasseBalanceado ===
+Classe x subconjunto:
+subconjunto  treino  validacao  teste  Total
+classe                                      
+Benigno         431         92     94    617
+Maligno         214         45     47    306
+Sem_Tumor       284         61     62    407
+Total           929        198    203   1330
+
+Classe x base (regra de nome do código):
+base_regra_nome  DESCONHECIDO  DMID  KAU  MIAS  Total
+classe                                               
+Benigno                     2   166  385    64    617
+Maligno                     0   130  124    52    306
+Sem_Tumor                   0   200    0   207    407
+Total                       2   496  509   323   1330
+
+Classe x base (por hash MD5 contra os originais):
+base_md5   DMID  KAU  MIAS  Total
+classe                           
+Benigno     166  387    64    617
+Maligno     130  124    52    306
+Sem_Tumor   200    0   207    407
+Total       496  511   323   1330
+
+Subconjunto x base (regra de nome):
+base_regra_nome  DESCONHECIDO  DMID  KAU  MIAS  Total
+subconjunto                                          
+treino                      2   359  348   220    929
+validacao                   0    70   80    48    198
+teste                       0    67   81    55    203
+Total                       2   496  509   323   1330
+
+Subconjunto x base (MD5):
+base_md5     DMID  KAU  MIAS  Total
+subconjunto                        
+treino        359  350   220    929
+validacao      70   80    48    198
+teste          67   81    55    203
+Total         496  511   323   1330
+
+Subconjunto x classe x base (regra de nome):
+base_regra_nome        DESCONHECIDO  DMID  KAU  MIAS  Total
+subconjunto classe                                         
+teste       Benigno               0    16   64    14     94
+            Maligno               0    22   17     8     47
+            Sem_Tumor             0    29    0    33     62
+treino      Benigno               2   120  266    43    431
+            Maligno               0    95   82    37    214
+            Sem_Tumor             0   144    0   140    284
+validacao   Benigno               0    30   55     7     92
+            Maligno               0    13   25     7     45
+            Sem_Tumor             0    27    0    34     61
+Total                             2   496  509   323   1330
+
+Rótulo original x classe atribuída (datasseBalanceado):
+classe                           Benigno  Maligno  Sem_Tumor   All
+rotulo_original                                                   
+BI-RADS 3                            387        0          0   387
+BI-RADS 4                              0      102          0   102
+BI-RADS 5                              0       22          0    22
+Class of abnormality=B               145        0          0   145
+Class of abnormality=B+M              20       20          0    40
+Class of abnormality=B+N               1        0          0     1
+Class of abnormality=M                 0      110          0   110
+Class of abnormality=NaN(vazio)        0        0        200   200
+SEVERITY=B                            63        0          0    63
+SEVERITY=B+M                           1        1          0     2
+SEVERITY=M                             0       51          0    51
+SEVERITY=NaN(vazio)                    0        0        207   207
+All                                  617      306        407  1330
+
+=== dataset_bruto (classe x base regra de nome) ===
+base_regra_nome  DESCONHECIDO  DMID  KAU  MIAS   All
+classe                                              
+Benigno                     2   166  385    64   617
+Maligno                     0   130  124    52   306
+Sem_Tumor                   0   200    0   207   407
+All                         2   496  509   323  1330
+
+=== datassetModelo (subconjunto x classe x base regra de nome) ===
+base_regra_nome        DESCONHECIDO  DMID  KAU  MIAS   All
+subconjunto classe                                        
+treino      Benigno               2   166  385     0   553
+            Maligno               0   130  124     0   254
+            Sem_Tumor             0   200    0     0   200
+validacao   Benigno               0     0    0    64    64
+            Maligno               0     0    0    52    52
+            Sem_Tumor             0     0    0   207   207
+All                               2   496  509   323  1330
+
+
+=== TAREFA 6: DESCONHECIDO ===
+subconjunto  classe                           arquivo                                                 origem_md5                              md5
+     treino Benigno inverted_2017_BC0020742_ CC_L.png KAU:birads3/king_birads3/inverted_2017_BC0020742_ CC_L.png be4626a083e891d8a8a4a053fc7350c8
+     treino Benigno inverted_2018_BC0022845_ CC_L.png KAU:birads3/king_birads3/inverted_2018_BC0022845_ CC_L.png 6e4df61cd9268e36811f5733a41b08c0
+
+Arquivos sem correspondência MD5 nas bases originais:
+Empty DataFrame
+Columns: [subconjunto, classe, arquivo, md5]
+Index: []
+
+Divergência regra-de-nome vs MD5:
+subconjunto  classe                           arquivo base_regra_nome base_md5                                                 origem_md5
+     treino Benigno inverted_2017_BC0020742_ CC_L.png    DESCONHECIDO      KAU KAU:birads3/king_birads3/inverted_2017_BC0020742_ CC_L.png
+     treino Benigno inverted_2018_BC0022845_ CC_L.png    DESCONHECIDO      KAU KAU:birads3/king_birads3/inverted_2018_BC0022845_ CC_L.png
+
+=== MIAS: 323 vs 322 ===
+Arquivos MIAS no datasseBalanceado: 323 | nomes únicos: 322 | MD5 únicos: 322
+MIAS com MD5 repetido:
+subconjunto  classe    arquivo          rotulo_original                              md5                                                           sha256
+     treino Benigno MDB144.png SEVERITY=B+M; CLASS=MISC e44337ca1fa3de34eb833686b7157afa dc7dec8f38c368514f049b45f84c6bc37710f9aaee0f421d87954cfcb50318fc
+     treino Maligno MDB144.png SEVERITY=B+M; CLASS=MISC e44337ca1fa3de34eb833686b7157afa dc7dec8f38c368514f049b45f84c6bc37710f9aaee0f421d87954cfcb50318fc
+Arquivos na pasta original Datassets/MIAS: 322
+
+=== Duplicatas exatas (MD5) em todo o datasseBalanceado ===
+Arquivos envolvidos: 46 | grupos: 23
+                             md5  n     subconjuntos         classes bases  entre_subconjuntos  classes_conflitantes
+023ee5b6527d7ad09a4f5b72fc12a2d6  2           treino Benigno+Maligno  DMID               False                  True
+08bf378293043239563d554790a87e2a  2           treino Benigno+Maligno  DMID               False                  True
+09832936b4a4cf3b749ada0204fc10e8  2           treino Benigno+Maligno  DMID               False                  True
+1d8d86461c1825a993046ba98eed1917  2  teste+validacao Benigno+Maligno  DMID                True                  True
+270e837f3e2c370fc4e2068d0e8179a8  2 treino+validacao         Benigno   KAU                True                 False
+31d12bab96cc99692ff7eae0e7be44bf  2           treino Benigno+Maligno  DMID               False                  True
+485448fd7ed659f72a85dab368fca249  2 treino+validacao Benigno+Maligno  DMID                True                  True
+4fa651922b2026fa1c94df696f490adc  2           treino Benigno+Maligno  DMID               False                  True
+514a86e82b46fefd82f83e503fcce3c0  2 treino+validacao Benigno+Maligno  DMID                True                  True
+6654bb69d25ff72a868aa9afd297f7d5  2     teste+treino         Benigno   KAU                True                 False
+6cb1bf591cb50323162297a67def43fd  2 treino+validacao Benigno+Maligno  DMID                True                  True
+79bccbb96b25985ba1315d932f81ba5e  2           treino Benigno+Maligno  DMID               False                  True
+7e3c00c66a77029a75dcb216c9532725  2           treino Benigno+Maligno  DMID               False                  True
+a70583831cba9b71f7f41a05b2992cc3  2     teste+treino Benigno+Maligno  DMID                True                  True
+bb14bba8967289afd27ceaae01f0568c  2           treino Benigno+Maligno  DMID               False                  True
+c018ec24b82e55e273dbdd9199c37d48  2           treino Benigno+Maligno  DMID               False                  True
+c2c485c8fa5ee549c5e98671d1df0f5f  2           treino Benigno+Maligno  DMID               False                  True
+c432a5a351dacc1df30cb55dc547ddaa  2     teste+treino Benigno+Maligno  DMID                True                  True
+e407f4e44b07a297696cbd1c1662031f  2 treino+validacao Benigno+Maligno  DMID                True                  True
+e44337ca1fa3de34eb833686b7157afa  2           treino Benigno+Maligno  MIAS               False                  True
+e6f954947cf9d0bb7ac0ff090c95b640  2 treino+validacao Benigno+Maligno  DMID                True                  True
+fb27b83393677f76f2a363040b2916f6  2           treino Benigno+Maligno  DMID               False                  True
+ff67240e7b104c2c8a04cd8249f69518  2        validacao Benigno+Maligno  DMID               False                  True
+
+Grupos com vazamento entre subconjuntos: 10 | grupos com rótulos conflitantes: 21
+Pares de subconjuntos afetados: {'treino+validacao': 6, 'teste+treino': 3, 'teste+validacao': 1}
+Bases dos grupos duplicados: {'DMID': 20, 'KAU': 2, 'MIAS': 1}
+
+=== Mesmo nome de arquivo em pastas diferentes (datasseBalanceado) ===
+Arquivos: 42 | nomes: 21
+treino/Benigno; treino/Maligno          7
+treino/Maligno; treino/Benigno          5
+treino/Maligno; validacao/Benigno       3
+treino/Benigno; teste/Maligno           2
+validacao/Maligno; teste/Benigno        1
+validacao/Benigno; treino/Maligno       1
+treino/Benigno; validacao/Maligno       1
+validacao/Benigno; validacao/Maligno    1
+
+=== Sobreposição de PACIENTE/ID entre subconjuntos (KAU = ano_BCxxxxx; DMID = IMGxxx; MIAS = mdbxxx) ===
+                 ids  ids_em_mais_de_um_subconjunto
+base_regra_nome                                    
+DESCONHECIDO       1                              0
+DMID             476                              8
+KAU              140                            103
+MIAS             322                              0
+
+
+=== TAREFA 5: contagem por rótulo original nos arquivos finais (datasseBalanceado) ===
+
+DMID: 496 arquivos | nomes únicos 476 | MD5 únicos 476
+classe                           Benigno  Maligno  Sem_Tumor  All
+rotulo_original                                                  
+Class of abnormality=B               145        0          0  145
+Class of abnormality=B+M              20       20          0   40
+Class of abnormality=B+N               1        0          0    1
+Class of abnormality=M                 0      110          0  110
+Class of abnormality=NaN(vazio)        0        0        200  200
+All                                  166      130        200  496
+
+KAU: 509 arquivos | nomes únicos 509 | MD5 únicos 507
+classe           Benigno  Maligno  All
+rotulo_original                       
+BI-RADS 3            385        0  385
+BI-RADS 4              0      102  102
+BI-RADS 5              0       22   22
+All                  385      124  509
+
+MIAS: 323 arquivos | nomes únicos 322 | MD5 únicos 322
+classe                           Benigno  Maligno  Sem_Tumor  All
+rotulo_original                                                  
+SEVERITY=B+M; CLASS=MISC               1        1          0    2
+SEVERITY=B; CLASS=ARCH                 9        0          0    9
+SEVERITY=B; CLASS=ASYM                 6        0          0    6
+SEVERITY=B; CLASS=CALC                12        0          0   12
+SEVERITY=B; CLASS=CIRC                19        0          0   19
+SEVERITY=B; CLASS=MISC                 6        0          0    6
+SEVERITY=B; CLASS=SPIC                11        0          0   11
+SEVERITY=M; CLASS=ARCH                 0       10          0   10
+SEVERITY=M; CLASS=ASYM                 0        9          0    9
+SEVERITY=M; CLASS=CALC                 0       13          0   13
+SEVERITY=M; CLASS=CIRC                 0        4          0    4
+SEVERITY=M; CLASS=MISC                 0        7          0    7
+SEVERITY=M; CLASS=SPIC                 0        8          0    8
+SEVERITY=NaN(vazio); CLASS=NORM        0        0        207  207
+All                                   64       52        207  323
+
+KAU por pasta original (MD5):
+0
+birads3/king_birads3    387
+birads4                 102
+birads5                  22
+
+
+=== SIMULAÇÃO SOMENTE-LEITURA: SepararPastasSobrepostasDMID (criar_datasset.py L95-180) ===
+Arquivos únicos gerados por classe: {'Sem_Tumor': 200, 'Benigno': 164, 'Maligno': 125} | Total: 489
+Linhas ignoradas/falhas: {'ignorado_classe_N': 36, 'Maligno_mascara_nao_encontrada': 5, 'Benigno_mascara_nao_encontrada': 2}
+Linhas puladas porque *_crop.png já existia na mesma classe: {'Benigno': 87, 'Maligno': 28}
+
+FIM
